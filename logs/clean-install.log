@@ -1,0 +1,46 @@
+The project and dependency caches start empty.
+Start 2026-12-17T09:19:24.141244+00:00
+Scanned 29 Lean source files. Zero matches for all forbidden strings.
+The standalone interface imports only Mathlib.
+Running toolchain
+toolchain exited with 0 after 0.1 seconds.
+Running fetch
+fetch exited with 0 after 140.0 seconds.
+Running build
+build exited with 0 after 90.8 seconds.
+All compiled modules have the required options.
+Matched all 9 dependency revisions in the manifest.
+Running audit
+audit exited with 0 after 20.9 seconds.
+Running printed-axioms
+printed-axioms exited with 0 after 12.2 seconds.
+Running export
+export exited with 0 after 21.7 seconds.
+Portable export contains 12 requested theorem bodies and ['Classical.choice', 'Quot.sound', 'propext'].
+Running kernel-export
+kernel-export exited with 0 after 15.5 seconds.
+Running kernel-hardened
+kernel-hardened exited with 0 after 19.0 seconds.
+Running lean4lean
+lean4lean exited with 0 after 18.7 seconds.
+Running nanoda
+nanoda exited with 0 after 9.6 seconds.
+Running con-leche
+con-leche exited with 0 after 3.1 seconds.
+Running con-ron
+con-ron exited with 0 after 1.9 seconds.
+Running kernel-fresh
+kernel-fresh exited with 0 after 157.6 seconds.
+All requested checks passed at 2026-12-17T09:27:56.113490+00:00.
+Source digests and portable exports match the first run byte for byte.
+Verified the pinned Git blob c3ccaab1fbcab93255634cabcc1ab0ba44237c49 for ef053c4f0a8614bc471c3d8267e6d159131ddd4d / statements/mo-149326.lean
+curl: (56) The requested URL returned error: 429
+Initial optional GitHub readback failed on HTTP 429 after the complete proof checks had passed.
+Retry with fresh external source cache and dual-digest verification.
+Retrieved c3ccaab1fbcab93255634cabcc1ab0ba44237c49 through the Git blobs API.
+Verified the pinned Git blob c3ccaab1fbcab93255634cabcc1ab0ba44237c49 for ef053c4f0a8614bc471c3d8267e6d159131ddd4d / statements/mo-149326.lean
+Retrieved e5e31198b04b75e8cf27f671ab07ca2e143420fd through the Git blobs API.
+Verified the pinned Git blob e5e31198b04b75e8cf27f671ab07ca2e143420fd for ef053c4f0a8614bc471c3d8267e6d159131ddd4d / reductions/mo-149326.R1.lean
+Verified the pinned Git blob c3ccaab1fbcab93255634cabcc1ab0ba44237c49 for fb89ddea735918c342d4cb3ce4ce3f482e61bf1d / statements/mo-149326.lean
+Verified the pinned Git blob e5e31198b04b75e8cf27f671ab07ca2e143420fd for fb89ddea735918c342d4cb3ce4ce3f482e61bf1d / reductions/mo-149326.R1.lean
+All three negated upstream statements checked by direct term assignment.

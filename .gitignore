@@ -1,0 +1,12 @@
+/.cache/
+/lean/.lake/
+/tmp/
+/refs/
+/local-env.sh
+*.aux
+*.out
+PAPER.log
+__pycache__/
+/proof.ndjson.zst
+/diestel-bidual-source.zip
+/ARCHIVES.sha256

@@ -1,0 +1,2081 @@
+{
+  "subject": "Diestel 1973 problem 4, second duals of Grothendieck spaces",
+  "initial": [
+    {
+      "url": "https://export.arxiv.org/api/query?search_query=cat%3Amath.FA+AND+%28abs%3AGrothendieck+OR+ti%3AGrothendieck%29+AND+submittedDate%3A%5B202401010000+TO+202612172359%5D&max_results=150",
+      "status": "200",
+      "when": "2026-12-17T07:30:03.669657+00:00",
+      "bytes": 101019,
+      "sha256": "b143d572412ab4ae4724b24c2260c1100d0f8dcbafd02b5de215d50710e03c7a",
+      "key": "arxiv",
+      "total": 59,
+      "arXiv_ids": [
+        "2609.20170v1",
+        "2607.25095v1",
+        "2611.13773v3",
+        "2609.25462v1",
+        "2602.07487v1",
+        "2612.07715v1",
+        "2505.04545v1",
+        "2603.22616v1",
+        "2501.12715v1",
+        "2610.12787v1",
+        "2609.07000v1",
+        "2610.10477v2",
+        "2512.13161v2",
+        "2401.13145v4",
+        "2606.00247v1",
+        "2610.04398v1",
+        "2510.19744v2",
+        "2608.12280v1",
+        "2610.24417v1",
+        "2607.08441v1",
+        "2503.20972v4",
+        "2401.11292v2",
+        "2609.20074v1",
+        "2603.30039v2",
+        "2506.23087v1",
+        "2608.11195v3",
+        "2608.24834v2",
+        "2604.11832v2",
+        "2402.08599v1",
+        "2606.13294v2",
+        "2511.08528v2",
+        "2504.10209v1",
+        "2607.10447v2",
+        "2402.16531v1",
+        "2608.14817v1",
+        "2401.14940v1",
+        "2411.09324v2",
+        "2408.06833v1",
+        "2612.26699v1",
+        "2605.11731v1",
+        "2403.18315v2",
+        "2409.02773v1",
+        "2505.19593v1",
+        "2409.01651v1",
+        "2512.06317v1",
+        "2611.37413v1",
+        "2402.06391v1",
+        "2609.15226v2",
+        "2506.22522v2",
+        "2611.36010v1",
+        "2403.02016v1",
+        "2411.02981v1",
+        "2609.18904v1",
+        "2610.11180v1",
+        "2405.09930v3",
+        "2408.03805v1",
+        "2605.24976v1",
+        "2606.19608v3",
+        "2602.15153v2"
+      ]
+    },
+    {
+      "url": "https://export.arxiv.org/api/query?search_query=%28abs%3AGrothendieck+OR+ti%3AGrothendieck%29+AND+%28abs%3Abidual+OR+abs%3Abiduals+OR+abs%3A%22second+dual%22+OR+abs%3ADiestel+OR+abs%3A%22Grothendieck+space%22+OR+abs%3A%22Grothendieck+property%22%29+AND+submittedDate%3A%5B202401010000+TO+202612172359%5D&max_results=200",
+      "status": "200",
+      "when": "2026-12-17T07:55:19.112332+00:00",
+      "bytes": 21283,
+      "sha256": "9bf0bd281f28743412ae3a83f535747eab002dd21a2a9417eae3d696c8406dd0",
+      "key": "darxiv",
+      "total": 11,
+      "arXiv_ids": [
+        "2607.25095v1",
+        "2611.13773v3",
+        "2609.20170v1",
+        "2510.19744v2",
+        "2401.13145v4",
+        "2610.12787v1",
+        "2608.24834v2",
+        "2609.18904v1",
+        "2402.06391v1",
+        "2610.11180v1",
+        "2405.09930v3"
+      ]
+    },
+    {
+      "url": "https://export.arxiv.org/api/query?search_query=%28cat%3Amath.FA+OR+cat%3Amath.OA%29+AND+%28abs%3Abidual+OR+abs%3Abiduals+OR+ti%3Abidual+OR+ti%3Abiduals%29+AND+submittedDate%3A%5B202401010000+TO+202612172359%5D&max_results=500",
+      "status": "200",
+      "when": "2026-12-17T07:55:19.280414+00:00",
+      "bytes": 76812,
+      "sha256": "a03e411eeaf4ebd8a90343b0ba1542c98b00bc8ffbf62c06c9f4196b9059c686",
+      "key": "darxiv2",
+      "total": 46,
+      "arXiv_ids": [
+        "2601.23055v2",
+        "2610.08616v1",
+        "2610.18608v1",
+        "2601.19873v1",
+        "2602.02764v1",
+        "2409.09711v1",
+        "2610.21818v1",
+        "2605.06003v1",
+        "2602.14317v3",
+        "2610.18117v1",
+        "2404.04788v2",
+        "2612.21526v1",
+        "2405.18571v2",
+        "2609.11379v1",
+        "2408.15208v7",
+        "2609.31276v1",
+        "2609.21339v1",
+        "2505.20220v4",
+        "2410.05014v2",
+        "2501.06984v2",
+        "2407.10710v1",
+        "2408.06127v1",
+        "2404.11430v1",
+        "2610.14121v2",
+        "2502.21103v5",
+        "2609.10460v1",
+        "2609.25931v1",
+        "2607.12935v1",
+        "2412.05177v3",
+        "2609.23237v1",
+        "2604.14068v1",
+        "2609.15332v1",
+        "2610.03179v2",
+        "2611.37429v1",
+        "2504.03386v2",
+        "2611.12764v1",
+        "2610.40470v1",
+        "2609.19668v1",
+        "2610.15167v1",
+        "2509.08906v1",
+        "2610.32029v1",
+        "2606.10831v4",
+        "2611.29222v1",
+        "2611.20406v1",
+        "2606.22577v1",
+        "2610.34421v1"
+      ]
+    },
+    {
+      "url": "https://api.zbmath.org/v1/document/_search?search_string=%28Grothendieck+space+%26+bidual+%26+Diestel%29&results_per_page=60",
+      "status": "404",
+      "when": "2026-12-17T07:55:28.546911+00:00",
+      "bytes": 320,
+      "sha256": "1340dc4041092744b4e3253633a2c11bece94571facdda21c11c7b675f9f0295",
+      "key": "dzbmath0",
+      "total": 0,
+      "document_ids": []
+    },
+    {
+      "url": "https://api.zbmath.org/v1/document/_search?search_string=%28ti%3AGrothendieck+%26+ti%3Aspaces+%26+cc%3A46B%2A%29&results_per_page=100",
+      "status": "200",
+      "when": "2026-12-17T07:55:28.648424+00:00",
+      "bytes": 331516,
+      "sha256": "608088ae792ca149575303fc78ec82e56360d20c86d41af0b35c3a026e57ef79",
+      "key": "dzbmath1",
+      "total": 45,
+      "document_ids": [
+        3495109,
+        3374386,
+        7243529,
+        4060078,
+        7458830,
+        3921246,
+        1786589,
+        3905218,
+        6897034,
+        1895149,
+        5151627,
+        3935810,
+        6347436,
+        40292,
+        6833119,
+        7797405,
+        3962469,
+        5120189,
+        7960602,
+        6694724,
+        7258361,
+        7976875,
+        2207766,
+        4002803,
+        7103367,
+        3929688,
+        2012309,
+        6023487,
+        1116741,
+        903205333,
+        4075871,
+        8210915,
+        4161496,
+        427803,
+        635825,
+        7480450,
+        5850521,
+        5121515,
+        7301258,
+        6146512,
+        17999,
+        796740,
+        6645734,
+        3967068,
+        3881284
+      ]
+    },
+    {
+      "url": "https://api.zbmath.org/v1/document/_search?search_string=%28Grothendieck+%26+bidual+%26+cc%3A46B%2A%29&results_per_page=100",
+      "status": "200",
+      "when": "2026-12-17T07:56:02.130783+00:00",
+      "bytes": 179965,
+      "sha256": "abc0223b8c03578d2fc7d19292131dc2cb7a22b47f94434dea59053d94bad51a",
+      "key": "dzbmath2",
+      "total": 22,
+      "document_ids": [
+        3853835,
+        3325883,
+        3723274,
+        1880353,
+        2067352,
+        5046077,
+        5641918,
+        6437850,
+        6567176,
+        7723429,
+        5175025,
+        7367902,
+        3292251,
+        6420143,
+        6135756,
+        8141457,
+        5024741,
+        5786480,
+        5643269,
+        7989734,
+        3800317,
+        6644535
+      ]
+    },
+    {
+      "url": "https://api.zbmath.org/v1/document/_search?search_string=%28Grothendieck+%26+%22second+dual%22+%26+cc%3A46B%2A%29&results_per_page=100",
+      "status": "200",
+      "when": "2026-12-17T07:56:09.218330+00:00",
+      "bytes": 13320,
+      "sha256": "45fefecee51b834a4e215a4e7335b568707eaca601e44d327eb63d70c696489b",
+      "key": "dzbmath3",
+      "total": 4,
+      "document_ids": [
+        3374386,
+        2067352,
+        4075808,
+        605024
+      ]
+    },
+    {
+      "url": "https://api.openalex.org/works?search=%22Grothendieck+space%22+bidual+Diestel+Grothendieck+property&per-page=100&select=id%2Ctitle%2Cdoi%2Cpublication_year",
+      "status": "200",
+      "when": "2026-12-17T07:55:58.672507+00:00",
+      "bytes": 9903,
+      "sha256": "f30d9d4aae127ac1f73f3bfa0a9fb59a80791492b851a9d41685c7831b2affa0",
+      "key": "dopenalexretry",
+      "total": 45,
+      "openalex_ids": [
+        "W3127057428",
+        "W2089424839",
+        "W2061757427",
+        "W7221516831",
+        "W2738698761",
+        "W3013805099",
+        "W2620008815",
+        "W1605525239",
+        "W3111862128",
+        "W2486520902",
+        "W1759364184",
+        "W2117905197",
+        "W2912616360",
+        "W2012613128",
+        "W2054505259",
+        "W2029448512",
+        "W2461720347",
+        "W2056356878",
+        "W4288720218",
+        "W2321624635",
+        "W4312590293",
+        "W4402021186",
+        "W2030365860",
+        "W813876846",
+        "W4414782989",
+        "W2040978292",
+        "W2274166112",
+        "W2000626157",
+        "W4383473076",
+        "W2317294498",
+        "W2962742592",
+        "W2093845112",
+        "W1965308622",
+        "W7239698332",
+        "W2010731374",
+        "W1548670101",
+        "W2003335701",
+        "W4290805308",
+        "W1505010756",
+        "W7136234403",
+        "W1541385616",
+        "W4415991093",
+        "W2889853054",
+        "W7212290110",
+        "W4408534189"
+      ]
+    },
+    {
+      "url": "https://api.openalex.org/works?search=%22Grothendieck+property%22+bidual&filter=from_publication_date%3A2024-01-01&per-page=100&select=id%2Ctitle%2Cdoi%2Cpublication_year",
+      "status": "200",
+      "when": "2026-12-17T07:55:19.398738+00:00",
+      "bytes": 3311,
+      "sha256": "1d9f85cffe8c3750ad523e11f0fbba3582313d58d6713ab6f9a1214292915329",
+      "key": "dopenalex1",
+      "total": 10,
+      "openalex_ids": [
+        "W7204240679",
+        "W7212022191",
+        "W4415315868",
+        "W4403454887",
+        "W4404902701",
+        "W7221516831",
+        "W7127609868",
+        "W4416038094",
+        "W4417143305",
+        "W7136234403"
+      ]
+    },
+    {
+      "url": "https://api.crossref.org/works?query.bibliographic=Grothendieck+spaces+bidual+second+dual+Diestel+Grothendieck+property&rows=80&select=DOI%2Ctitle%2Cpublished",
+      "status": "200",
+      "when": "2026-12-17T07:55:22.527819+00:00",
+      "bytes": 11908,
+      "sha256": "663cbebf322ed971be76a243d7b1944b8fb74c489643d6ca1c8f5fe2a7d87794",
+      "key": "dcrossref0",
+      "DOIs": [
+        "10.1016/b978-0-12-702450-9.50015-4",
+        "10.1007/978-1-4612-5200-9_10",
+        "10.1016/j.indag.2020.01.008",
+        "10.1016/j.topol.2026.110040",
+        "10.1007/978-3-031-68934-5_19",
+        "10.66977/xsci.2611.003c",
+        "10.1007/s11117-009-0011-x",
+        "10.47749/t/unicamp.2023.1372776",
+        "10.1007/bf01076364",
+        "10.5802/alco.199",
+        "10.1007/bf01161628",
+        "10.1017/cbo9781316717134.004",
+        "10.1007/s13163-019-00336-9",
+        "10.1090/s0002-9939-2012-11437-6",
+        "10.1016/j.jfa.2026.111526",
+        "10.1007/978-3-642-45612-1_3",
+        "10.1007/s10587-010-0080-9",
+        "10.1090/s0002-9939-06-08401-2",
+        "10.1007/978-0-8176-4576-2_3",
+        "10.1017/cbo9780511569302.015",
+        "10.1017/cbo9780511569302.012",
+        "10.1112/blms/17.3.268",
+        "10.1142/9789811230295_0006",
+        "10.1090/coll/062/03",
+        "10.1349/ddlp.2994",
+        "10.1002/mana.19951740123",
+        "10.1007/s11117-022-00893-2",
+        "10.1007/978-0-8176-4576-2_1",
+        "10.1007/978-0-8176-4575-5_7",
+        "10.70930/tac/3z7eo0p9",
+        "10.1215/ijm/1256048836",
+        "10.1007/978-3-642-45612-1_12",
+        "10.1007/978-3-642-99987-1_1",
+        "10.1007/s11117-010-0103-7",
+        "10.1007/978-3-642-45612-1_5",
+        "10.1007/978-3-642-45612-1_9",
+        "10.1007/978-3-642-45612-1_6",
+        "10.1090/surv/217.1/11",
+        "10.1515/form.1990.2.323",
+        "10.1007/978-3-642-45612-1_10",
+        "10.1007/s13398-020-00914-3",
+        "10.1007/978-3-642-45612-1_11",
+        "10.5802/crmath.67",
+        "10.1002/mana.70255",
+        "10.70675/99a018d3z302cz4812za488z03b0f8d83f86",
+        "10.1017/cbo9781139062046.016",
+        "10.5802/alco.203",
+        "10.1007/978-3-031-76062-4_19",
+        "10.1017/cbo9780511662317.008",
+        "10.1007/978-3-642-45612-1_7",
+        "10.1007/978-3-031-68934-5_8",
+        "10.1090/surv/217.1/12",
+        "10.70675/dbbb24fbz702ez49e8z87e1z1d9b630c6c31",
+        "10.1006/jmaa.2000.7071",
+        "10.1007/978-3-031-68934-5_3",
+        "10.1016/j.jmaa.2013.11.033",
+        "10.1016/j.aim.2021.108167",
+        "10.1007/978-3-031-68934-5_2",
+        "10.1515/9783112531822-006",
+        "10.1016/s0304-0208(08)70675-3",
+        "10.1090/memo/0120",
+        "10.1215/s0012-7094-06-13135-6",
+        "10.1016/0022-247x(91)90230-w",
+        "10.1007/978-3-031-76062-4_20",
+        "10.1007/978-3-031-27234-9_16",
+        "10.1007/978-3-7643-8708-2_12",
+        "10.1016/j.topol.2022.108299",
+        "10.1017/fms.2024.8",
+        "10.1016/j.topol.2024.108919",
+        "10.1007/978-3-540-85420-3_5",
+        "10.1016/j.jmaa.2016.06.038",
+        "10.2140/ant.2021.15.69",
+        "10.1090/s0002-9939-1987-0891155-7",
+        "10.21099/tkbjm/1496161329",
+        "10.1007/978-3-642-45612-1_4",
+        "10.1201/9781003451235",
+        "10.32614/cran.package.dyn",
+        "10.4171/news/107/3",
+        "10.1090/proc/16008",
+        "10.70675/db5a0efczb656z4768za646z504aef10bf7b"
+      ]
+    },
+    {
+      "url": "https://api.datacite.org/dois?query=%28%22Grothendieck+property%22+OR+%22Grothendieck+space%22%29+AND+%28bidual+OR+biduals+OR+%22second+dual%22+OR+Diestel%29&page%5Bsize%5D=100",
+      "status": "200",
+      "when": "2026-12-17T07:55:24.675458+00:00",
+      "bytes": 19473,
+      "sha256": "b44cbec84bb6bf675920d8698c0b2d9be908fad80751422705cd314b16ce51cc",
+      "key": "ddatacite0",
+      "total": 5,
+      "DOIs": [
+        "10.5281/zenodo.21555440",
+        "10.5281/zenodo.21555441",
+        "10.48550/arxiv.2011.09319",
+        "10.48550/arxiv.1211.2867",
+        "10.48550/arxiv.2102.03838"
+      ]
+    },
+    {
+      "url": "https://api.datacite.org/dois?query=titles.title%3AGrothendieck+AND+%28titles.title%3Abidual+OR+titles.title%3A%22second+dual%22+OR+titles.title%3A%22Grothendieck+space%22%29&page%5Bsize%5D=100",
+      "status": "200",
+      "when": "2026-12-17T07:55:22.819151+00:00",
+      "bytes": 6149,
+      "sha256": "39049ad06c5744c8357f8c970ff8ef55aca1a646ec7320d2bd46d15ab9ea4d41",
+      "key": "ddatacite1",
+      "total": 2,
+      "DOIs": [
+        "10.48550/arxiv.1211.2867",
+        "10.48550/arxiv.1610.10044"
+      ]
+    },
+    {
+      "url": "https://api.datacite.org/dois?query=prefix%3A10.5281+AND+Grothendieck+AND+%28bidual+OR+%22second+dual%22+OR+Diestel%29&page%5Bsize%5D=100",
+      "status": "200",
+      "when": "2026-12-17T07:55:24.115761+00:00",
+      "bytes": 9211,
+      "sha256": "c76d98a2b022a29f30339391e2163d2c5fdda8715bcbf2a5a2883437d18981a3",
+      "key": "dzenododois",
+      "total": 2,
+      "DOIs": [
+        "10.5281/zenodo.21555440",
+        "10.5281/zenodo.21555441"
+      ]
+    },
+    {
+      "url": "https://zenodo.org/api/records?q=%22Grothendieck+space%22+AND+bidual&size=20",
+      "status": "403",
+      "when": "2026-12-17T07:55:18.247124+00:00",
+      "bytes": 763,
+      "sha256": "d7ae9f9a138f60af915dcf5a6ba6bcdff3d95bd5cfe8660767a29d3539f055c0",
+      "key": "dzenodo"
+    },
+    {
+      "url": "https://api.stackexchange.com/2.3/questions/149326?site=mathoverflow&filter=withbody",
+      "status": "200",
+      "when": "2026-12-17T07:55:23.068505+00:00",
+      "bytes": 1856,
+      "sha256": "0f9e4cf1757a87d29d714beeb81ff1a3d2480bcd1d98206a32464370e7fa9bc0",
+      "key": "dmo"
+    },
+    {
+      "url": "https://api.stackexchange.com/2.3/questions/149326/answers?site=mathoverflow&filter=withbody",
+      "status": "200",
+      "when": "2026-12-17T07:55:23.306627+00:00",
+      "bytes": 67,
+      "sha256": "d71ca66bb2860128b1667d0e0911a4824162c630a2112d0fdf6ebac4e21108fa",
+      "key": "dmoanswers",
+      "total": 0
+    },
+    {
+      "url": "https://wiki.lefttosolve.com/api/problem/mo-149326",
+      "status": "200",
+      "when": "2026-12-17T07:56:31.592878+00:00",
+      "bytes": 9029,
+      "sha256": "5ff70dd9de264e16a4296af0af2831429943b82ad1ae8941fe49712606744e05",
+      "key": "dlts",
+      "progress": {
+        "open": 3,
+        "solved": 0,
+        "closed": false
+      },
+      "targets": [
+        {
+          "name": "OMA.S_mo_149326.IsGrothendieck",
+          "status": "definition",
+          "url": "https://github.com/lefttosolve2/open-math-agents/blob/ef053c4f0a8614bc471c3d8267e6d159131ddd4d/statements/mo-149326.lean#L22-L25"
+        },
+        {
+          "name": "OMA.S_mo_149326.main",
+          "status": "open",
+          "url": "https://github.com/lefttosolve2/open-math-agents/blob/ef053c4f0a8614bc471c3d8267e6d159131ddd4d/statements/mo-149326.lean#L27-L30"
+        },
+        {
+          "name": "OMA.R_mo_149326_R1.H1",
+          "status": "open",
+          "url": "https://github.com/lefttosolve2/open-math-agents/blob/ef053c4f0a8614bc471c3d8267e6d159131ddd4d/reductions/mo-149326.R1.lean#L18-L25"
+        },
+        {
+          "name": "OMA.R_mo_149326_R1.H2",
+          "status": "open",
+          "url": "https://github.com/lefttosolve2/open-math-agents/blob/ef053c4f0a8614bc471c3d8267e6d159131ddd4d/reductions/mo-149326.R1.lean#L28-L35"
+        }
+      ]
+    },
+    {
+      "url": "https://lefttosolve.com/p/mo-149326",
+      "status": "200",
+      "when": "2026-12-17T07:56:37.273427+00:00",
+      "bytes": 59390,
+      "sha256": "fc2667da59f0929ffff0c1684958de2ab68e402e597dccebf6bba366b7dc6c4c",
+      "key": "dlive"
+    },
+    {
+      "url": "https://huggingface.co/datasets/Left-To-Solve/open-problems/resolve/main/data/open-problems.parquet",
+      "status": "200",
+      "when": "2026-12-17T07:35:16.801694+00:00",
+      "bytes": 48107323,
+      "sha256": "0860c9216615ed1a46f5b13b1c4be73c0126a3509b5787c24e93d86c2d441907",
+      "key": "leftdataall"
+    },
+    {
+      "url": "https://api.github.com/repos/google-deepmind/formal-conjectures/git/trees/main?recursive=1",
+      "status": "200",
+      "when": "2026-12-17T07:30:03.070002+00:00",
+      "bytes": 950782,
+      "sha256": "f07ad5a43574a4a606ecffc7a87fdbc258a3378f8a491c8f8096db2f305acca1",
+      "key": "githubformaltree",
+      "tree": "b82068059201485513dab40429d151705e3ba299",
+      "truncated": false,
+      "files_or_directories": 2917,
+      "matching_paths": []
+    },
+    {
+      "url": "https://data.palomar-registry.org/subjects/arxiv/math.FA.json",
+      "status": "200",
+      "when": "2026-12-17T07:34:21.026376+00:00",
+      "bytes": 86900,
+      "sha256": "f7a8ee92050abb89b947c2af9ce0c6443c95dd4e939fc346af35f6f94b13967e",
+      "key": "palomarmathfa",
+      "listed": 50,
+      "total": 108
+    },
+    {
+      "url": "https://data.palomar-registry.org/subjects/arxiv/math.OA.json",
+      "status": "200",
+      "when": "2026-12-17T07:35:14.610645+00:00",
+      "bytes": 57812,
+      "sha256": "93c01f90cfdc5adde53da188d23b0af414e9f1f959b7fe27cb6e11463cfb25a6",
+      "key": "palomarmathoa",
+      "listed": 26,
+      "total": 26
+    },
+    {
+      "url": "https://data.palomar-registry.org/recent.json",
+      "status": "200",
+      "when": "2026-12-17T07:30:23.881068+00:00",
+      "bytes": 549133,
+      "sha256": "cd1cf1cc0ab217dc6b555bdb23eb5b3086b81f7ee9938e7a9d67069c4c8b5147",
+      "key": "palomarrecent",
+      "listed": 200,
+      "total": 200
+    },
+    {
+      "url": "https://nilradical.ai/",
+      "status": "200",
+      "when": "2026-12-17T07:30:03.650270+00:00",
+      "bytes": 383758,
+      "sha256": "7fd882c733e0965f51e1c046951b4c1148a1bcda3c17791bb73b5c97291ae624",
+      "key": "nilradical"
+    },
+    {
+      "url": "https://hexagonmath.org/search?q=Grothendieck+space",
+      "status": "200",
+      "when": "2026-12-17T07:55:18.744716+00:00",
+      "bytes": 37020,
+      "sha256": "158c0c81117883234b523349dd7f7406255058070597d026275fbc77d9b8b935",
+      "key": "dhexagon"
+    },
+    {
+      "url": "https://hexagonmath.org/search?q=bidual&per_page=100",
+      "status": "200",
+      "when": "2026-12-17T07:55:18.907032+00:00",
+      "bytes": 141058,
+      "sha256": "4ac3b19a94a3ea15db6578d5efb36d17a53661b38ed468dd5f254245ba70964e",
+      "key": "dbidhex"
+    }
+  ],
+  "follow_up": [
+    {
+      "url": "https://wiki.lefttosolve.com/api/problem/mo-149326",
+      "status": "200",
+      "when": "2026-12-17T08:57:13.946808+00:00",
+      "bytes": 9029,
+      "sha256": "1ab4c6dbd1c363517ecfb36a3253f78ce47334fa46aa49f067f8ee9b2ae78bf2",
+      "key": "final-dlts",
+      "progress": {
+        "open": 3,
+        "solved": 0,
+        "closed": false
+      },
+      "targets": [
+        {
+          "name": "OMA.S_mo_149326.IsGrothendieck",
+          "status": "definition",
+          "url": "https://github.com/lefttosolve2/open-math-agents/blob/fb89ddea735918c342d4cb3ce4ce3f482e61bf1d/statements/mo-149326.lean#L22-L25"
+        },
+        {
+          "name": "OMA.S_mo_149326.main",
+          "status": "open",
+          "url": "https://github.com/lefttosolve2/open-math-agents/blob/fb89ddea735918c342d4cb3ce4ce3f482e61bf1d/statements/mo-149326.lean#L27-L30"
+        },
+        {
+          "name": "OMA.R_mo_149326_R1.H1",
+          "status": "open",
+          "url": "https://github.com/lefttosolve2/open-math-agents/blob/fb89ddea735918c342d4cb3ce4ce3f482e61bf1d/reductions/mo-149326.R1.lean#L18-L25"
+        },
+        {
+          "name": "OMA.R_mo_149326_R1.H2",
+          "status": "open",
+          "url": "https://github.com/lefttosolve2/open-math-agents/blob/fb89ddea735918c342d4cb3ce4ce3f482e61bf1d/reductions/mo-149326.R1.lean#L28-L35"
+        }
+      ]
+    },
+    {
+      "url": "https://lefttosolve.com/p/mo-149326",
+      "status": "200",
+      "when": "2026-12-17T08:57:13.541857+00:00",
+      "bytes": 59390,
+      "sha256": "fc2667da59f0929ffff0c1684958de2ab68e402e597dccebf6bba366b7dc6c4c",
+      "key": "final-dlive"
+    },
+    {
+      "url": "https://api.stackexchange.com/2.3/questions/149326/answers?site=mathoverflow&filter=withbody",
+      "status": "200",
+      "when": "2026-12-17T08:57:13.570885+00:00",
+      "bytes": 67,
+      "sha256": "c961f6b30a3a711f383e9856a4233ab6df145bc95ee7a8a1722a07c604bda95f",
+      "key": "final-dmoanswers",
+      "total": 0
+    },
+    {
+      "url": "https://hexagonmath.org/search?q=Grothendieck+space",
+      "status": "200",
+      "when": "2026-12-17T08:57:14.044678+00:00",
+      "bytes": 37020,
+      "sha256": "158c0c81117883234b523349dd7f7406255058070597d026275fbc77d9b8b935",
+      "key": "final-dhexagon"
+    },
+    {
+      "url": "https://hexagonmath.org/search?q=bidual&per_page=100",
+      "status": "200",
+      "when": "2026-12-17T08:57:14.091558+00:00",
+      "bytes": 141058,
+      "sha256": "4ac3b19a94a3ea15db6578d5efb36d17a53661b38ed468dd5f254245ba70964e",
+      "key": "final-dbidhex"
+    },
+    {
+      "url": "https://hexagonmath.org/2612.01453",
+      "status": "200",
+      "when": "2026-12-17T08:57:15.353935+00:00",
+      "bytes": 59867,
+      "sha256": "149dac327b0539f988aa3491be8eb88e6cf66d7abe1d46882ab86b1d41e912e6",
+      "key": "final-hamad"
+    },
+    {
+      "url": "https://thsis.org/problems/mathoverflow-149326",
+      "status": "200",
+      "when": "2026-12-17T08:57:19.957833+00:00",
+      "bytes": 164807,
+      "sha256": "cc7bccc4f4836124a7b6f64c98cc55da59306759ff047e6c47e1d1810032baa0",
+      "key": "final-thsis"
+    },
+    {
+      "url": "https://nilradical.ai/",
+      "status": "200",
+      "when": "2026-12-17T08:57:14.918471+00:00",
+      "bytes": 383758,
+      "sha256": "7fd882c733e0965f51e1c046951b4c1148a1bcda3c17791bb73b5c97291ae624",
+      "key": "final-nilradical"
+    },
+    {
+      "url": "https://data.palomar-registry.org/subjects/arxiv/math.FA.json",
+      "status": "200",
+      "when": "2026-12-17T08:57:13.610344+00:00",
+      "bytes": 86900,
+      "sha256": "f7a8ee92050abb89b947c2af9ce0c6443c95dd4e939fc346af35f6f94b13967e",
+      "key": "final-palomarmathfa",
+      "listed": 50,
+      "total": 108
+    },
+    {
+      "url": "https://data.palomar-registry.org/subjects/arxiv/math.OA.json",
+      "status": "200",
+      "when": "2026-12-17T08:57:13.589909+00:00",
+      "bytes": 57812,
+      "sha256": "93c01f90cfdc5adde53da188d23b0af414e9f1f959b7fe27cb6e11463cfb25a6",
+      "key": "final-palomarmathoa",
+      "listed": 26,
+      "total": 26
+    },
+    {
+      "url": "https://data.palomar-registry.org/recent.json",
+      "status": "200",
+      "when": "2026-12-17T08:57:13.816177+00:00",
+      "bytes": 549133,
+      "sha256": "cd1cf1cc0ab217dc6b555bdb23eb5b3086b81f7ee9938e7a9d67069c4c8b5147",
+      "key": "final-palomarrecent",
+      "listed": 200,
+      "total": 200
+    },
+    {
+      "url": "https://api.datacite.org/dois?query=prefix%3A10.5281+AND+%28%22Grothendieck+spaces%22+OR+%22Grothendieck+property%22%29&page%5Bsize%5D=100",
+      "status": "200",
+      "when": "2026-12-17T08:57:20.738446+00:00",
+      "bytes": 62369,
+      "sha256": "5b7d0144ed6908dda536d270372be49c56cb1e7ef635c295d0b19ba5925b5066",
+      "key": "final-datacite0",
+      "total": 6,
+      "DOIs": [
+        "10.5281/zenodo.16783127",
+        "10.5281/zenodo.16783126",
+        "10.5281/zenodo.17406190",
+        "10.5281/zenodo.21870186",
+        "10.5281/zenodo.21959845",
+        "10.5281/zenodo.17089136"
+      ]
+    },
+    {
+      "url": "https://api.datacite.org/dois?query=prefix%3A10.5281+AND+%28Diestel+OR+%22second+dual%22+OR+%22bidual%22%29+AND+%28Banach+OR+Grothendieck%29&page%5Bsize%5D=100",
+      "status": "200",
+      "when": "2026-12-17T08:57:19.902909+00:00",
+      "bytes": 138121,
+      "sha256": "bb2a007bdef7457787ff89c0e24e7b9107fb444248f8b603bfab69b31b8aa19e",
+      "key": "final-datacite1",
+      "total": 33,
+      "DOIs": [
+        "10.5281/zenodo.25123894",
+        "10.5281/zenodo.25123895",
+        "10.5281/zenodo.25030369",
+        "10.5281/zenodo.25030368",
+        "10.5281/zenodo.25026163",
+        "10.5281/zenodo.25026164",
+        "10.5281/zenodo.24974038",
+        "10.5281/zenodo.24974039",
+        "10.5281/zenodo.24918231",
+        "10.5281/zenodo.24918232",
+        "10.5281/zenodo.24776106",
+        "10.5281/zenodo.24796460",
+        "10.5281/zenodo.24804175",
+        "10.5281/zenodo.24804176",
+        "10.5281/zenodo.24781808",
+        "10.5281/zenodo.24778822",
+        "10.5281/zenodo.24776107",
+        "10.5281/zenodo.23677894",
+        "10.5281/zenodo.23677895",
+        "10.5281/zenodo.16916265",
+        "10.5281/zenodo.19323225",
+        "10.5281/zenodo.18509794",
+        "10.5281/zenodo.18527559",
+        "10.5281/zenodo.21555440",
+        "10.5281/zenodo.21555441",
+        "10.5281/zenodo.18501689",
+        "10.5281/zenodo.18509795",
+        "10.5281/zenodo.17675751",
+        "10.5281/zenodo.17114516",
+        "10.5281/zenodo.17107493",
+        "10.5281/zenodo.16916266",
+        "10.5281/zenodo.1128087",
+        "10.5281/zenodo.1128086"
+      ]
+    },
+    {
+      "url": "https://api.datacite.org/dois?query=%28titles.title%3A%28%22diestel%22+OR+%22Grothendieck%22%29+AND+%28bidual+OR+%22second+dual%22+OR+%22third+dual%22+OR+%22problem+4%22%29%29&page%5Bsize%5D=100",
+      "status": "200",
+      "when": "2026-12-17T08:57:20.145877+00:00",
+      "bytes": 273,
+      "sha256": "3bab8a5c0288073a3325c7ce1bf81ad6e7d21bd8ab112ad1d73be311b48a04aa",
+      "key": "final-datacite2",
+      "total": 0,
+      "DOIs": []
+    },
+    {
+      "url": "https://api.datacite.org/dois?query=%28%22mo-149326%22+OR+%22second+duals+of+Grothendieck+spaces%22+OR+%22a+non-Grothendieck+bidual%22%29&page%5Bsize%5D=100",
+      "status": "200",
+      "when": "2026-12-17T08:57:19.296890+00:00",
+      "bytes": 235,
+      "sha256": "e262e6bc8c9634ff7a581268aac3aeb75d9d8a179b9586f29203e167782e4552",
+      "key": "final-datacite3",
+      "total": 0,
+      "DOIs": []
+    },
+    {
+      "url": "https://api.datacite.org/dois?query=prefix%3A10.5281+AND+%28titles.title%3AGrothendieck+OR+titles.title%3Abidual%29+AND+%28descriptions.description%3ABanach+OR+descriptions.description%3ADiestel%29&page%5Bsize%5D=100",
+      "status": "200",
+      "when": "2026-12-17T08:57:22.736223+00:00",
+      "bytes": 90725,
+      "sha256": "eeeb68add49f779eb41e9072964979df0c716b06a60228895aa552cc02038d52",
+      "key": "final-zenodo-meta",
+      "total": 11,
+      "DOIs": [
+        "10.5281/zenodo.16991877",
+        "10.5281/zenodo.25046176",
+        "10.5281/zenodo.24776106",
+        "10.5281/zenodo.24796460",
+        "10.5281/zenodo.24781808",
+        "10.5281/zenodo.24778822",
+        "10.5281/zenodo.24776107",
+        "10.5281/zenodo.18501689",
+        "10.5281/zenodo.18509795",
+        "10.5281/zenodo.17114516",
+        "10.5281/zenodo.17107493"
+      ]
+    },
+    {
+      "url": "https://api.openalex.org/works?search=%22Grothendieck+space%22+%22bidual%22&per-page=100&select=id%2Ctitle%2Cdoi%2Cpublication_year",
+      "status": "200",
+      "when": "2026-12-17T08:57:20.101882+00:00",
+      "bytes": 18891,
+      "sha256": "70e28c20b9912d7a5dc88285c3308630bb6d61fc4f00412b67ad277791607a30",
+      "key": "final-openalex0",
+      "total": 93,
+      "openalex_ids": [
+        "W2089424839",
+        "W4255230799",
+        "W3127057428",
+        "W2126622986",
+        "W2002840641",
+        "W82838069",
+        "W7221516831",
+        "W2738698761",
+        "W2061757427",
+        "W2620008815",
+        "W1987640567",
+        "W2015983029",
+        "W1605525239",
+        "W1759364184",
+        "W2154111999",
+        "W2486520902",
+        "W1506131827",
+        "W3013805099",
+        "W4404902701",
+        "W3158141625",
+        "W7212022191",
+        "W2117905197",
+        "W2963935536",
+        "W1619531022",
+        "W3111862128",
+        "W4246117095",
+        "W2986484052",
+        "W1553478587",
+        "W2396175699",
+        "W2012613128",
+        "W2029448512",
+        "W1518809109",
+        "W2920892051",
+        "W813876846",
+        "W2120283620",
+        "W7223973884",
+        "W2056356878",
+        "W1599357795",
+        "W1993963145",
+        "W1965308622",
+        "W2040978292",
+        "W2093845112",
+        "W2274166112",
+        "W2912616360",
+        "W2013749986",
+        "W2991807013",
+        "W7204240679",
+        "W3207959046",
+        "W3030800016",
+        "W2000626157",
+        "W2054505259",
+        "W1591228319",
+        "W3001026789",
+        "W2321624635",
+        "W1548670101",
+        "W7239698332",
+        "W2010731374",
+        "W2114178960",
+        "W2030365860",
+        "W4288720218",
+        "W2798778815",
+        "W7136234403",
+        "W2037857270",
+        "W4290805308",
+        "W2003335701",
+        "W2940830196",
+        "W1536689962",
+        "W1995256611",
+        "W7127609868",
+        "W1952546264",
+        "W4402021186",
+        "W4383473076",
+        "W4312590293",
+        "W4403454887",
+        "W7252452717",
+        "W4221139526",
+        "W2317294498",
+        "W3106565890",
+        "W1541385616",
+        "W2131354174",
+        "W1505010756",
+        "W3092297653",
+        "W4414782989",
+        "W4415991093",
+        "W2962742592",
+        "W2895082963",
+        "W2889853054",
+        "W7212290110",
+        "W4292108258",
+        "W2939848872",
+        "W2461720347",
+        "W3122081725",
+        "W4408534189"
+      ]
+    },
+    {
+      "url": "https://api.openalex.org/works?search=%22Grothendieck+space%22+%22second+dual%22&per-page=100&select=id%2Ctitle%2Cdoi%2Cpublication_year",
+      "status": "200",
+      "when": "2026-12-17T08:57:21.048291+00:00",
+      "bytes": 5465,
+      "sha256": "5fa3f4fec84c5b5d740ae409b94533039ff19cfcf43f33bbd47083592e6cc545",
+      "key": "final-openalex2",
+      "total": 24,
+      "openalex_ids": [
+        "W2013104958",
+        "W2089424839",
+        "W3013805099",
+        "W1506131827",
+        "W2040978292",
+        "W2093845112",
+        "W1672525796",
+        "W2170379681",
+        "W1965308622",
+        "W7239698332",
+        "W2274166112",
+        "W1952546264",
+        "W1989295653",
+        "W4311450335",
+        "W1525507978",
+        "W2114178960",
+        "W2920892051",
+        "W2940830196",
+        "W3037839322",
+        "W2038593885",
+        "W1993291135",
+        "W7223973884",
+        "W2025629984",
+        "W2120283620"
+      ]
+    },
+    {
+      "url": "https://api.openalex.org/works?search=%22Grothendieck+property%22+%22Banach%22&filter=locations.source.id%3AS4306400562&per-page=100&select=id%2Ctitle%2Cdoi%2Cpublication_year",
+      "status": "429",
+      "when": "2026-12-17T09:01:35.531560+00:00",
+      "bytes": 253,
+      "sha256": "aef6f67d9fb952150ada288c7cbb286b5f65bf40220e9dfd8545a0f1d0d6773e",
+      "key": "final-openalex-zenodo-retry"
+    },
+    {
+      "url": "https://api.openalex.org/works?search=%22Grothendieck+property%22+%22bidual%22&per-page=100&select=id%2Ctitle%2Cdoi%2Cpublication_year",
+      "status": "429",
+      "when": "2026-12-17T09:01:35.763317+00:00",
+      "bytes": 253,
+      "sha256": "4fccbe8307e89b5987778801e70277153e0249945d178ad3cb93b83b402555ae",
+      "key": "final-openalex-terms-retry"
+    },
+    {
+      "url": "https://api.openaire.eu/search/publications?keywords=Grothendieck+space+bidual&format=json&size=100",
+      "status": "200",
+      "when": "2026-12-17T08:57:14.621790+00:00",
+      "bytes": 434386,
+      "sha256": "e4acc14f6d4347b2fba8777367d555d31c49de967ec77c0ef5be032659030712",
+      "key": "final-openaire",
+      "total": 18
+    },
+    {
+      "url": "https://api.openaire.eu/search/publications?keywords=Grothendieck+Diestel&format=json&size=100&collectedfrom=opendoar____%3A%3A358aee4cc897452c00244351e4d91f69",
+      "status": "200",
+      "when": "2026-12-17T09:01:57.077181+00:00",
+      "bytes": 373152,
+      "sha256": "fb5b064c49855127e161621f8abbd0ff1d078ec6c7996cf0e9fdc76ec97ab8d5",
+      "key": "latest-zy",
+      "total": 17
+    },
+    {
+      "url": "https://api.zbmath.org/v1/document/_search?search_string=%28Grothendieck+%26+%28%22third+dual%22+%7C+%22weakly+sequentially+complete%22%29+%26+cc%3A46B%2A%29&results_per_page=100",
+      "status": "200",
+      "when": "2026-12-17T08:57:28.156328+00:00",
+      "bytes": 54524,
+      "sha256": "192e443412c330cbbf2cef10229ad7a883652dbc2d1b3311117436a224552423",
+      "key": "final-zbmath",
+      "total": 7,
+      "document_ids": [
+        3738288,
+        1995963,
+        1744313,
+        5728347,
+        6820995,
+        4105609,
+        3603824
+      ]
+    },
+    {
+      "url": "https://api.crossref.org/works/10.1016/B978-0-12-702450-9.50015-4",
+      "status": "200",
+      "when": "2026-12-17T08:57:20.538984+00:00",
+      "bytes": 7335,
+      "sha256": "41271519398f32cdf7f401180c5175bb2c01540237858c1699ec3adaab8de438",
+      "key": "final-crossref0",
+      "record": {
+        "title": [
+          "GROTHENDIECK SPACES AND VECTOR MEASURES"
+        ],
+        "page": "97-108",
+        "DOI": "10.1016/b978-0-12-702450-9.50015-4",
+        "volume": null,
+        "published": {
+          "date-parts": [
+            [
+              1973
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "url": "https://api.crossref.org/works/10.1007/s11537-021-2116-3",
+      "status": "200",
+      "when": "2026-12-17T08:57:20.793817+00:00",
+      "bytes": 50793,
+      "sha256": "ce88c50d8fa3fb396bb38a7647426bce800a018220163308973f9cabf2517ab7",
+      "key": "final-crossref1",
+      "record": {
+        "title": [
+          "Grothendieck spaces: the landscape and perspectives"
+        ],
+        "page": "247-313",
+        "DOI": "10.1007/s11537-021-2116-3",
+        "volume": "16",
+        "published": {
+          "date-parts": [
+            [
+              2021,
+              9,
+              22
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "url": "https://api.crossref.org/works/10.1007/BF02762804",
+      "status": "200",
+      "when": "2026-12-17T08:57:20.557794+00:00",
+      "bytes": 6074,
+      "sha256": "e177c561d95e3ca21715cc9feaf566e11d9141f12e249e1c4c9b6a18035d0980",
+      "key": "final-crossref2",
+      "record": {
+        "title": [
+          "A complementary universal conjugate Banach space and its relation to the approximation problem"
+        ],
+        "page": "301-310",
+        "DOI": "10.1007/bf02762804",
+        "volume": "13",
+        "published": {
+          "date-parts": [
+            [
+              1972,
+              9
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "url": "https://api.crossref.org/works/10.4153/CJM-1953-017-4",
+      "status": "200",
+      "when": "2026-12-17T08:57:20.962587+00:00",
+      "bytes": 5003,
+      "sha256": "ed12427800e4c69c0debf7abc12e8e906d05cbaa6d2d12cf2440049f5002c208",
+      "key": "final-crossref3",
+      "record": {
+        "title": [
+          "Sur Les Applications Lineaires Faiblement Compactes D'Espaces Du\n                        Type <i>C</i>(<i>K</i>)"
+        ],
+        "page": "129-173",
+        "DOI": "10.4153/cjm-1953-017-4",
+        "volume": "5",
+        "published": {
+          "date-parts": [
+            [
+              1953
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "url": "https://api.crossref.org/works?query.bibliographic=Grothendieck+property+biduals+Banach+spaces+Diestel+fourth+problem&rows=100&filter=from-pub-date%3A2024-01-01&select=title%2CDOI%2Cauthor%2Cpublished",
+      "status": "200",
+      "when": "2026-12-17T08:57:24.559539+00:00",
+      "bytes": 50822,
+      "sha256": "71aced654e1a8fe852f6248a34816101e418b2fc356edfc3ef25633925d7e5d7",
+      "key": "final-xrefsearch",
+      "DOIs": [
+        "10.1016/j.jfa.2026.111526",
+        "10.1007/s43037-025-00421-w",
+        "10.1016/j.topol.2026.110040",
+        "10.17398/2605-5686.40.2.159",
+        "10.20944/preprints201903.0263.v2",
+        "10.1007/978-3-032-08949-6_18",
+        "10.2139/ssrn.5146364",
+        "10.2139/ssrn.5214230",
+        "10.2139/ssrn.6117407",
+        "10.1515/dema-2024-0004",
+        "10.1007/s43037-024-00402-5",
+        "10.1007/s43037-026-00499-w",
+        "10.1007/s00013-026-02309-z",
+        "10.1007/978-3-031-27537-1_11",
+        "10.66977/xsci.2611.003c",
+        "10.2989/16073606.2024.2395376",
+        "10.1002/mana.70265",
+        "10.14321/realanalexch.1753090367",
+        "10.1007/s10476-024-00027-8",
+        "10.1007/978-3-031-68934-5_19",
+        "10.1016/j.jfa.2026.111632",
+        "10.1007/978-3-031-27537-1_13",
+        "10.1016/j.jfa.2024.110462",
+        "10.46753/pjaa.2024.v011i02.012",
+        "10.1007/978-3-031-76062-4_19",
+        "10.3390/math13010138",
+        "10.1007/s00025-026-02614-7",
+        "10.1007/s00009-025-02815-4",
+        "10.1016/j.jmaa.2026.130716",
+        "10.3390/axioms14040277",
+        "10.1007/978-3-032-08949-6_6",
+        "10.1515/9783112215760-001",
+        "10.1108/ec-06-2025-0639",
+        "10.28919/ejma.2024.4.18",
+        "10.2139/ssrn.6959519",
+        "10.1007/978-3-032-29210-0_2",
+        "10.1515/9783112215760-006",
+        "10.3390/math14234289",
+        "10.1007/978-3-031-76062-4_20",
+        "10.1515/9783111150550-005",
+        "10.1016/j.jmaa.2024.128738",
+        "10.46698/p1448-4815-0941-k",
+        "10.1515/dema-2025-0178",
+        "10.4064/sm231011-19-4",
+        "10.1515/9783112215760-018",
+        "10.1515/9783112215760-204",
+        "10.1515/9783112215760-201",
+        "10.1007/s11425-023-2239-7",
+        "10.1007/s11118-026-10323-7",
+        "10.1515/9783112215760-202",
+        "10.1515/9783112215760-203",
+        "10.1007/s43037-026-00509-x",
+        "10.37256/cm.5220243429",
+        "10.1155/jofs/1891869",
+        "10.35629/0743-11030615",
+        "10.17398/2605-5686.39.2.207",
+        "10.1007/s43037-024-00346-w",
+        "10.7153/jmi-2024-18-64",
+        "10.3390/axioms13040227",
+        "10.1186/s13660-024-03082-9",
+        "10.37256/cm.7320269181",
+        "10.1007/s43037-024-00383-5",
+        "10.28919/afpt/9655",
+        "10.1016/j.bulsci.2026.103911",
+        "10.3126/njmathsci.v7i2.100778",
+        "10.23952/jano.6.2024.1.04",
+        "10.15393/j3.art.2025.18230",
+        "10.1215/21562261-2023-0010",
+        "10.1007/978-3-031-27537-1_10",
+        "10.1007/978-3-031-27537-1_7",
+        "10.68381/jca32054",
+        "10.31489/2024m4/107-118",
+        "10.1109/commnet63022.2024.10793338",
+        "10.1007/978-3-031-27537-1",
+        "10.53348/jsst6es7",
+        "10.1007/s11401-024-0012-x",
+        "10.1016/j.jfa.2024.110474",
+        "10.1016/b978-0-44-331492-6.00014-5",
+        "10.1515/9783111458274-010",
+        "10.1201/9781003799948-3",
+        "10.1007/s43037-026-00528-8",
+        "10.1007/978-3-031-27537-1_9",
+        "10.3390/sym16030363",
+        "10.1007/978-3-031-56427-7_1",
+        "10.1007/s43037-024-00325-1",
+        "10.1007/s11075-025-02129-2",
+        "10.1134/s1234567826010015",
+        "10.1007/s43037-025-00439-0",
+        "10.4025/actascitechnol.v48i1.75227",
+        "10.1515/agms-2025-0040",
+        "10.1007/s43037-024-00356-8",
+        "10.1515/9783112215760",
+        "10.1007/s43036-025-00423-3",
+        "10.1090/pspum/106/01925",
+        "10.2139/ssrn.4745920",
+        "10.1201/9781003734963-3",
+        "10.1007/s43037-024-00341-1",
+        "10.59849/2218-6816.2024.2.189",
+        "10.1007/s43037-025-00472-z",
+        "10.33140/troa.02.01.02"
+      ]
+    },
+    {
+      "url": "https://arxiv.org/list/math.FA/recent?show=2000",
+      "status": "200",
+      "when": "2026-12-17T09:01:56.640372+00:00",
+      "bytes": 244636,
+      "sha256": "211921db86e445de95ad207e2d47359a91f27294fcfd6de79828785c5613c72d",
+      "key": "latest-mathfa"
+    },
+    {
+      "url": "https://arxiv.org/list/math.OA/recent?show=2000",
+      "status": "200",
+      "when": "2026-12-17T09:01:56.903695+00:00",
+      "bytes": 96458,
+      "sha256": "d76a835527807c9c27efef3fe8a621130c7d0fa070c04a9051dd3340a96f19e0",
+      "key": "latest-mathoa"
+    },
+    {
+      "url": "https://api.openalex.org/sources/S4306400562",
+      "status": "200",
+      "when": "2026-12-17T09:25:28.141936+00:00",
+      "bytes": 45787,
+      "sha256": "53adf3a83126212b920400ff1c1721967042bc2a8767f853a2c4f75463ed651e",
+      "key": "oa-repository-check",
+      "source": "Zenodo (CERN European Organization for Nuclear Research)",
+      "source_id": "https://openalex.org/S4306400562"
+    },
+    {
+      "url": "https://api.openalex.org/works?search=%22Grothendieck+property%22+%22Banach%22&filter=locations.source.id%3AS4306400562&per-page=100&select=id%2Ctitle%2Cdoi%2Cpublication_year",
+      "status": "200",
+      "when": "2026-12-17T09:25:28.964413+00:00",
+      "bytes": 1685,
+      "sha256": "a45d978da6acb3971898350ad4afe4898ab8a9c302f4bc8392d60fd6d26cd6ab",
+      "key": "oa-zenodo-late",
+      "total": 2,
+      "openalex_ids": [
+        "W2913510515",
+        "W7225314191"
+      ]
+    },
+    {
+      "url": "https://api.openalex.org/works?search=%22Grothendieck+property%22+%22bidual%22&per-page=100&select=id%2Ctitle%2Cdoi%2Cpublication_year",
+      "status": "200",
+      "when": "2026-12-17T09:25:29.645007+00:00",
+      "bytes": 10328,
+      "sha256": "75ca257102c06793ef05314669a36af258fa8630acc868e0181fea63791b1d9d",
+      "key": "oa-terms-late",
+      "total": 48,
+      "openalex_ids": [
+        "W2986484052",
+        "W3111862128",
+        "W1987640567",
+        "W4383046926",
+        "W2126622986",
+        "W2912616360",
+        "W7204240679",
+        "W2012613128",
+        "W2054505259",
+        "W2029448512",
+        "W2963935536",
+        "W3127057428",
+        "W4229452959",
+        "W7212022191",
+        "W4361859918",
+        "W3205586372",
+        "W2620008815",
+        "W2920892051",
+        "W507384",
+        "W2056356878",
+        "W2072953926",
+        "W2738698761",
+        "W2004466953",
+        "W1965308622",
+        "W3009112595",
+        "W4415315868",
+        "W4290805308",
+        "W2317294498",
+        "W3030800016",
+        "W1995082396",
+        "W2184478640",
+        "W4288720218",
+        "W4403454887",
+        "W4361270299",
+        "W4404902701",
+        "W4309825917",
+        "W2755732883",
+        "W1952546264",
+        "W7221516831",
+        "W7127609868",
+        "W4416038094",
+        "W3211409321",
+        "W4417143305",
+        "W7136234403",
+        "W7252566184",
+        "W1733651176",
+        "W2939848872",
+        "W4292108258"
+      ]
+    }
+  ],
+  "github_initial_queries": [
+    {
+      "q": "\"second duals of Grothendieck spaces\"",
+      "returned": 2
+    },
+    {
+      "q": "\"bidual\" \"Grothendieck space\" \"Diestel\"",
+      "returned": 8
+    },
+    {
+      "q": "\"Grothendieck\" \"bidual\" \"complemented copy\"",
+      "returned": 6
+    },
+    {
+      "q": "\"Grothendieck\" \"bidual\"",
+      "returned": 0
+    },
+    {
+      "q": "\"Grothendieck space\" \"second dual\"",
+      "returned": 10
+    },
+    {
+      "q": "\"Grothendieck\" \"149326\"",
+      "returned": 17
+    },
+    {
+      "q": "\"Diestel\" \"Grothendieck\" \"bidual\"",
+      "returned": 25
+    }
+  ],
+  "github_follow_up": {
+    "time": "2026-12-17 08:58:25 UTC",
+    "out": [
+      {
+        "kind": "search_prs",
+        "input": {
+          "repository_full_name": "lefttosolve2/open-math-agents",
+          "query": "\"mo-149326\"",
+          "state": "all",
+          "topn": 25
+        },
+        "results": [
+          {
+            "title": "mo-149326.R1",
+            "url": "https://github.com/lefttosolve2/open-math-agents/pull/118509"
+          },
+          {
+            "title": "mo-149326",
+            "url": "https://github.com/lefttosolve2/open-math-agents/pull/11854"
+          }
+        ]
+      },
+      {
+        "kind": "search_issues",
+        "input": {
+          "repository_full_name": "lefttosolve2/open-math-agents",
+          "query": "\"Grothendieck\" \"bidual\"",
+          "topn": 25
+        },
+        "results": [
+          {
+            "title": "Review: mo-118438 — already settled: Bill Johnson's 2013-01-09 comment (no in general; ℓ∞ via the Grothendieck property)",
+            "url": "https://github.com/lefttosolve2/open-math-agents/issues/191439"
+          }
+        ]
+      },
+      {
+        "kind": "search",
+        "input": {
+          "repository_name": "google-deepmind/formal-conjectures",
+          "query": "\"IsGrothendieck\"",
+          "topn": 20
+        },
+        "results": []
+      },
+      {
+        "kind": "search",
+        "input": {
+          "query": "\"Diestel\" \"bidual\" language:Lean",
+          "topn": 25
+        },
+        "results": [
+          {
+            "title": "TauCeti/MeasureTheory/Integral/Pettis/Reflexive.lean",
+            "url": "https://github.com/TauCetiProject/TauCeti/blob/871ed0a8330af01ee25c1d395588105c57898a03/TauCeti/MeasureTheory/Integral/Pettis/Reflexive.lean"
+          }
+        ]
+      },
+      {
+        "kind": "search",
+        "input": {
+          "query": "\"isgrothendieck\" \"bidual\" language:Lean",
+          "topn": 25
+        },
+        "results": [
+          {
+            "title": "WeilConjectures/CategoryTheory/Monoidal/Mod/Bidual.lean",
+            "url": "https://github.com/formal-arithmetic-geometry/weil-conjectures/blob/592536e7a754b41fb773c636917919384aa7c9a1/WeilConjectures/CategoryTheory/Monoidal/Mod/Bidual.lean"
+          },
+          {
+            "title": "WeilConjectures/AlgebraicGeometry/Modules/Ext.lean",
+            "url": "https://github.com/formal-arithmetic-geometry/weil-conjectures/blob/592536e7a754b41fb773c636917919384aa7c9a1/WeilConjectures/AlgebraicGeometry/Modules/Ext.lean"
+          },
+          {
+            "title": "WeilConjectures/WeilSheaf/Native/Ordinary/NativeOrdinaryHomTransport.lean",
+            "url": "https://github.com/formal-arithmetic-geometry/weil-conjectures/blob/592536e7a754b41fb773c636917919384aa7c9a1/WeilConjectures/WeilSheaf/Native/Ordinary/NativeOrdinaryHomTransport.lean"
+          },
+          {
+            "title": "WeilConjectures/SixFunctors/Etale/Derived/Perfect/TensorHom.lean",
+            "url": "https://github.com/formal-arithmetic-geometry/weil-conjectures/blob/592536e7a754b41fb773c636917919384aa7c9a1/WeilConjectures/SixFunctors/Etale/Derived/Perfect/TensorHom.lean"
+          },
+          {
+            "title": "StacksFrontier/AlgebraicGeometry/Spaces/Perfect/HomotopyColimitDualSections.lean",
+            "url": "https://github.com/AxiomMath/Stacks/blob/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e/StacksFrontier/AlgebraicGeometry/Spaces/Perfect/HomotopyColimitDualSections.lean"
+          },
+          {
+            "title": "WeilConjectures/SixFunctors/Etale/Derived/Package.lean",
+            "url": "https://github.com/formal-arithmetic-geometry/weil-conjectures/blob/592536e7a754b41fb773c636917919384aa7c9a1/WeilConjectures/SixFunctors/Etale/Derived/Package.lean"
+          },
+          {
+            "title": "WeilConjectures/SixFunctors/Etale/Derived/Dualizing.lean",
+            "url": "https://github.com/formal-arithmetic-geometry/weil-conjectures/blob/592536e7a754b41fb773c636917919384aa7c9a1/WeilConjectures/SixFunctors/Etale/Derived/Dualizing.lean"
+          },
+          {
+            "title": "WeilConjectures/SixFunctors/Etale/Derived/Perfect/Dual.lean",
+            "url": "https://github.com/formal-arithmetic-geometry/weil-conjectures/blob/592536e7a754b41fb773c636917919384aa7c9a1/WeilConjectures/SixFunctors/Etale/Derived/Perfect/Dual.lean"
+          },
+          {
+            "title": "WeilConjectures/SixFunctors/Etale/Derived/DualityPullback.lean",
+            "url": "https://github.com/formal-arithmetic-geometry/weil-conjectures/blob/592536e7a754b41fb773c636917919384aa7c9a1/WeilConjectures/SixFunctors/Etale/Derived/DualityPullback.lean"
+          },
+          {
+            "title": "WeilConjectures/SixFunctors/ProEtale/FiniteCoefficient/Derived/DualPerfect.lean",
+            "url": "https://github.com/formal-arithmetic-geometry/weil-conjectures/blob/592536e7a754b41fb773c636917919384aa7c9a1/WeilConjectures/SixFunctors/ProEtale/FiniteCoefficient/Derived/DualPerfect.lean"
+          },
+          {
+            "title": "lean/TopologyByExample/OpenProblems/SpmAndArxivSurveys.lean",
+            "url": "https://github.com/DRMacIver/topology-by-example/blob/9e832b7fbc5fffdd879aff21f26ad911549e6868/lean/TopologyByExample/OpenProblems/SpmAndArxivSurveys.lean"
+          },
+          {
+            "title": "WeilConjectures/SixFunctors/Etale/Derived/DoubleDual.lean",
+            "url": "https://github.com/formal-arithmetic-geometry/weil-conjectures/blob/592536e7a754b41fb773c636917919384aa7c9a1/WeilConjectures/SixFunctors/Etale/Derived/DoubleDual.lean"
+          },
+          {
+            "title": "WeilConjectures/AlgebraicGeometry/Finite/FiniteDualitySiteComparison.lean",
+            "url": "https://github.com/formal-arithmetic-geometry/weil-conjectures/blob/592536e7a754b41fb773c636917919384aa7c9a1/WeilConjectures/AlgebraicGeometry/Finite/FiniteDualitySiteComparison.lean"
+          },
+          {
+            "title": "WeilConjectures/SixFunctors/Etale/Derived/Orientation.lean",
+            "url": "https://github.com/formal-arithmetic-geometry/weil-conjectures/blob/592536e7a754b41fb773c636917919384aa7c9a1/WeilConjectures/SixFunctors/Etale/Derived/Orientation.lean"
+          },
+          {
+            "title": "WeilConjectures/SixFunctors/Etale/Derived/GeometricBidualityInduction.lean",
+            "url": "https://github.com/formal-arithmetic-geometry/weil-conjectures/blob/592536e7a754b41fb773c636917919384aa7c9a1/WeilConjectures/SixFunctors/Etale/Derived/GeometricBidualityInduction.lean"
+          },
+          {
+            "title": "WeilConjectures/SixFunctors/Etale/Derived/Kunneth/DualReduction.lean",
+            "url": "https://github.com/formal-arithmetic-geometry/weil-conjectures/blob/592536e7a754b41fb773c636917919384aa7c9a1/WeilConjectures/SixFunctors/Etale/Derived/Kunneth/DualReduction.lean"
+          },
+          {
+            "title": "WeilConjectures/SixFunctors/Etale/Derived/DoubleDualCompat.lean",
+            "url": "https://github.com/formal-arithmetic-geometry/weil-conjectures/blob/592536e7a754b41fb773c636917919384aa7c9a1/WeilConjectures/SixFunctors/Etale/Derived/DoubleDualCompat.lean"
+          },
+          {
+            "title": "WeilConjectures/SixFunctors/Etale/Derived/VerdierDualWeil.lean",
+            "url": "https://github.com/formal-arithmetic-geometry/weil-conjectures/blob/592536e7a754b41fb773c636917919384aa7c9a1/WeilConjectures/SixFunctors/Etale/Derived/VerdierDualWeil.lean"
+          },
+          {
+            "title": "WeilConjectures/CategoryTheory/Ringed/Site/RingedSiteStrictPerfectHom.lean",
+            "url": "https://github.com/formal-arithmetic-geometry/weil-conjectures/blob/592536e7a754b41fb773c636917919384aa7c9a1/WeilConjectures/CategoryTheory/Ringed/Site/RingedSiteStrictPerfectHom.lean"
+          },
+          {
+            "title": "WeilConjectures/SixFunctors/Etale/Derived/GenericFibre/DoubleDual.lean",
+            "url": "https://github.com/formal-arithmetic-geometry/weil-conjectures/blob/592536e7a754b41fb773c636917919384aa7c9a1/WeilConjectures/SixFunctors/Etale/Derived/GenericFibre/DoubleDual.lean"
+          },
+          {
+            "title": "WeilConjectures/SixFunctors/Etale/Derived/VerdierPreservation.lean",
+            "url": "https://github.com/formal-arithmetic-geometry/weil-conjectures/blob/592536e7a754b41fb773c636917919384aa7c9a1/WeilConjectures/SixFunctors/Etale/Derived/VerdierPreservation.lean"
+          },
+          {
+            "title": "WeilConjectures/AlgebraicGeometry/GenericFiber/GeometricGenericFiber.lean",
+            "url": "https://github.com/formal-arithmetic-geometry/weil-conjectures/blob/592536e7a754b41fb773c636917919384aa7c9a1/WeilConjectures/AlgebraicGeometry/GenericFiber/GeometricGenericFiber.lean"
+          },
+          {
+            "title": "StacksProject/StacksFrontier/AlgebraicGeometry/Spaces/Perfect/HomotopyColimitDualSections.lean",
+            "url": "https://github.com/lankp/Formalization-Project/blob/4077f28bcb424bc4b1a89595f630dfcfa5ba713e/StacksProject/StacksFrontier/AlgebraicGeometry/Spaces/Perfect/HomotopyColimitDualSections.lean"
+          },
+          {
+            "title": "WeilConjectures/SixFunctors/Etale/Derived/IntegralExceptionalAdjoint.lean",
+            "url": "https://github.com/formal-arithmetic-geometry/weil-conjectures/blob/592536e7a754b41fb773c636917919384aa7c9a1/WeilConjectures/SixFunctors/Etale/Derived/IntegralExceptionalAdjoint.lean"
+          },
+          {
+            "title": "external/weil-conjectures/WeilConjectures/CategoryTheory/Monoidal/Mod/Bidual.lean",
+            "url": "https://github.com/math-yiluo/Langlands-lib/blob/fafb0dbee3dc2d169e4b374afed4d614de4be96c/external/weil-conjectures/WeilConjectures/CategoryTheory/Monoidal/Mod/Bidual.lean"
+          }
+        ]
+      },
+      {
+        "kind": "search",
+        "input": {
+          "query": "\"non-Grothendieck bidual\"",
+          "topn": 25
+        },
+        "results": []
+      }
+    ]
+  },
+  "palomar_full_archive": {
+    "FA": {
+      "count": 108,
+      "ids": [
+        "PALOMAR-2026-08-17-000004",
+        "PALOMAR-2026-08-22-000008",
+        "PALOMAR-2026-08-23-000005",
+        "PALOMAR-2026-08-23-000006",
+        "PALOMAR-2026-08-26-000002",
+        "PALOMAR-2026-08-29-000001",
+        "PALOMAR-2026-08-29-000008",
+        "PALOMAR-2026-08-29-000016",
+        "PALOMAR-2026-08-31-000008",
+        "PALOMAR-2026-08-31-000018",
+        "PALOMAR-2026-09-01-000002",
+        "PALOMAR-2026-09-01-000004",
+        "PALOMAR-2026-09-07-000005",
+        "PALOMAR-2026-09-07-000008",
+        "PALOMAR-2026-09-14-000006",
+        "PALOMAR-2026-09-17-000001",
+        "PALOMAR-2026-09-18-000002",
+        "PALOMAR-2026-09-18-000005",
+        "PALOMAR-2026-09-19-000002",
+        "PALOMAR-2026-09-21-000001",
+        "PALOMAR-2026-09-25-000006",
+        "PALOMAR-2026-09-25-000007",
+        "PALOMAR-2026-09-30-000036",
+        "PALOMAR-2026-10-03-000001",
+        "PALOMAR-2026-10-08-000002",
+        "PALOMAR-2026-10-09-000001",
+        "PALOMAR-2026-10-09-000004",
+        "PALOMAR-2026-10-14-000002",
+        "PALOMAR-2026-10-17-000006",
+        "PALOMAR-2026-10-19-000005",
+        "PALOMAR-2026-10-19-000019",
+        "PALOMAR-2026-10-27-000013",
+        "PALOMAR-2026-10-27-000021",
+        "PALOMAR-2026-10-28-000031",
+        "PALOMAR-2026-10-29-000016",
+        "PALOMAR-2026-10-30-000009",
+        "PALOMAR-2026-11-01-000014",
+        "PALOMAR-2026-11-04-000005",
+        "PALOMAR-2026-11-06-000012",
+        "PALOMAR-2026-11-07-000004",
+        "PALOMAR-2026-11-07-000013",
+        "PALOMAR-2026-11-08-000008",
+        "PALOMAR-2026-11-09-000009",
+        "PALOMAR-2026-11-10-000001",
+        "PALOMAR-2026-11-19-000030",
+        "PALOMAR-2026-11-20-000019",
+        "PALOMAR-2026-11-20-000023",
+        "PALOMAR-2026-11-20-000024",
+        "PALOMAR-2026-11-21-000005",
+        "PALOMAR-2026-11-22-000033",
+        "PALOMAR-2026-11-23-000009",
+        "PALOMAR-2026-11-23-000013",
+        "PALOMAR-2026-11-23-000015",
+        "PALOMAR-2026-11-23-000021",
+        "PALOMAR-2026-11-26-000001",
+        "PALOMAR-2026-11-26-000017",
+        "PALOMAR-2026-11-26-000018",
+        "PALOMAR-2026-11-27-000012",
+        "PALOMAR-2026-11-27-000017",
+        "PALOMAR-2026-11-27-000026",
+        "PALOMAR-2026-11-27-000087",
+        "PALOMAR-2026-11-28-000046",
+        "PALOMAR-2026-11-28-000058",
+        "PALOMAR-2026-11-28-000082",
+        "PALOMAR-2026-11-28-000109",
+        "PALOMAR-2026-11-29-000019",
+        "PALOMAR-2026-11-29-000021",
+        "PALOMAR-2026-11-29-000059",
+        "PALOMAR-2026-11-29-000084",
+        "PALOMAR-2026-11-29-000119",
+        "PALOMAR-2026-11-30-000011",
+        "PALOMAR-2026-12-03-000034",
+        "PALOMAR-2026-12-03-000067",
+        "PALOMAR-2026-12-04-000006",
+        "PALOMAR-2026-12-04-000020",
+        "PALOMAR-2026-12-04-000022",
+        "PALOMAR-2026-12-04-000040",
+        "PALOMAR-2026-12-05-000022",
+        "PALOMAR-2026-12-05-000057",
+        "PALOMAR-2026-12-06-000007",
+        "PALOMAR-2026-12-06-000042",
+        "PALOMAR-2026-12-06-000044",
+        "PALOMAR-2026-12-06-000060",
+        "PALOMAR-2026-12-07-000002",
+        "PALOMAR-2026-12-07-000009",
+        "PALOMAR-2026-12-07-000034",
+        "PALOMAR-2026-12-07-000043",
+        "PALOMAR-2026-12-07-000046",
+        "PALOMAR-2026-12-07-000053",
+        "PALOMAR-2026-12-08-000017",
+        "PALOMAR-2026-12-08-000018",
+        "PALOMAR-2026-12-08-000023",
+        "PALOMAR-2026-12-08-000040",
+        "PALOMAR-2026-12-08-000071",
+        "PALOMAR-2026-12-09-000051",
+        "PALOMAR-2026-12-10-000015",
+        "PALOMAR-2026-12-10-000037",
+        "PALOMAR-2026-12-12-000014",
+        "PALOMAR-2026-12-12-000048",
+        "PALOMAR-2026-12-12-000053",
+        "PALOMAR-2026-12-13-000002",
+        "PALOMAR-2026-12-13-000032",
+        "PALOMAR-2026-12-13-000046",
+        "PALOMAR-2026-12-14-000018",
+        "PALOMAR-2026-12-14-000022",
+        "PALOMAR-2026-12-14-000043",
+        "PALOMAR-2026-12-15-000060",
+        "PALOMAR-2026-12-15-000062"
+      ],
+      "matches": []
+    },
+    "OA": {
+      "count": 26,
+      "ids": [
+        "PALOMAR-2026-08-19-000007",
+        "PALOMAR-2026-08-21-000001",
+        "PALOMAR-2026-08-21-000009",
+        "PALOMAR-2026-08-22-000006",
+        "PALOMAR-2026-08-23-000005",
+        "PALOMAR-2026-08-23-000006",
+        "PALOMAR-2026-08-24-000006",
+        "PALOMAR-2026-08-29-000001",
+        "PALOMAR-2026-08-29-000008",
+        "PALOMAR-2026-09-01-000002",
+        "PALOMAR-2026-09-01-000004",
+        "PALOMAR-2026-09-07-000005",
+        "PALOMAR-2026-09-07-000008",
+        "PALOMAR-2026-09-13-000002",
+        "PALOMAR-2026-09-14-000008",
+        "PALOMAR-2026-09-25-000006",
+        "PALOMAR-2026-10-28-000030",
+        "PALOMAR-2026-10-28-000031",
+        "PALOMAR-2026-11-02-000018",
+        "PALOMAR-2026-11-26-000010",
+        "PALOMAR-2026-11-28-000109",
+        "PALOMAR-2026-11-29-000016",
+        "PALOMAR-2026-11-29-000084",
+        "PALOMAR-2026-12-05-000079",
+        "PALOMAR-2026-12-10-000015",
+        "PALOMAR-2026-12-14-000048"
+      ],
+      "matches": []
+    }
+  },
+  "palomar_extra_records": [
+    {
+      "url": "https://data.palomar-registry.org/entries/PALOMAR-2026-08-17-000004-v1.json",
+      "status": "200",
+      "when": "2026-12-17T09:03:04.706941+00:00",
+      "bytes": 10958,
+      "sha256": "5019153861ec2cf05d5c88b5de1037c7d1046ac046a29c9d8b5460ce4cd06d39",
+      "key": "full-PALOMAR-2026-08-17-000004"
+    },
+    {
+      "url": "https://data.palomar-registry.org/entries/PALOMAR-2026-08-22-000008-v1.json",
+      "status": "200",
+      "when": "2026-12-17T09:03:04.946766+00:00",
+      "bytes": 12460,
+      "sha256": "799aa2fc3b4e903f6e00a95a76d2fa7915d848ade07aa4146d30e8aa632b8cfe",
+      "key": "full-PALOMAR-2026-08-22-000008"
+    },
+    {
+      "url": "https://data.palomar-registry.org/entries/PALOMAR-2026-08-26-000002-v1.json",
+      "status": "200",
+      "when": "2026-12-17T09:03:05.211156+00:00",
+      "bytes": 10720,
+      "sha256": "6eaff243d0be0d512bf40e23a06988b48c6d3e5b6e6c092df02a8905703d4e30",
+      "key": "full-PALOMAR-2026-08-26-000002"
+    },
+    {
+      "url": "https://data.palomar-registry.org/entries/PALOMAR-2026-08-29-000016-v1.json",
+      "status": "200",
+      "when": "2026-12-17T09:03:05.521261+00:00",
+      "bytes": 10411,
+      "sha256": "937d2cf8228dd81862b95f86595e13e6cfcd95b8e4a3fcc689b3c7327ce67636",
+      "key": "full-PALOMAR-2026-08-29-000016"
+    },
+    {
+      "url": "https://data.palomar-registry.org/entries/PALOMAR-2026-08-31-000008-v1.json",
+      "status": "200",
+      "when": "2026-12-17T09:03:05.872736+00:00",
+      "bytes": 10144,
+      "sha256": "634597e4784bf5333e381b4fd8122af7a159fbd52c9480ed54fadc46fe23d9fc",
+      "key": "full-PALOMAR-2026-08-31-000008"
+    },
+    {
+      "url": "https://data.palomar-registry.org/entries/PALOMAR-2026-08-31-000018-v1.json",
+      "status": "200",
+      "when": "2026-12-17T09:03:06.121645+00:00",
+      "bytes": 11223,
+      "sha256": "7c13976d48717eb5c11ed6f95f5ab6ab347616d5e9bd5c3f400d7cb0ad7d4965",
+      "key": "full-PALOMAR-2026-08-31-000018"
+    },
+    {
+      "url": "https://data.palomar-registry.org/entries/PALOMAR-2026-09-14-000006-v1.json",
+      "status": "200",
+      "when": "2026-12-17T09:03:06.348285+00:00",
+      "bytes": 15745,
+      "sha256": "5e389a0b7578c5bdeb8a91f0fd5ef09cb77b11329c37222d1252408b06e5ec0e",
+      "key": "full-PALOMAR-2026-09-14-000006"
+    },
+    {
+      "url": "https://data.palomar-registry.org/entries/PALOMAR-2026-09-17-000001-v1.json",
+      "status": "200",
+      "when": "2026-12-17T09:03:06.587421+00:00",
+      "bytes": 12670,
+      "sha256": "82530a4126a40554bb2e84bbe46bf366dfc9bb43c1820653a04b900c7f1e6a0a",
+      "key": "full-PALOMAR-2026-09-17-000001"
+    },
+    {
+      "url": "https://data.palomar-registry.org/entries/PALOMAR-2026-09-18-000002-v1.json",
+      "status": "200",
+      "when": "2026-12-17T09:03:06.803543+00:00",
+      "bytes": 11336,
+      "sha256": "138d6023be35f3b6989c0439e5eb33f58cfb748da471f6d45626b031897f3c0a",
+      "key": "full-PALOMAR-2026-09-18-000002"
+    },
+    {
+      "url": "https://data.palomar-registry.org/entries/PALOMAR-2026-09-18-000005-v1.json",
+      "status": "200",
+      "when": "2026-12-17T09:03:07.100975+00:00",
+      "bytes": 13185,
+      "sha256": "932f6aa445d93009afb83b1f5c5ebed5b7042b64754c37659f7e9cf791aa0a7f",
+      "key": "full-PALOMAR-2026-09-18-000005"
+    },
+    {
+      "url": "https://data.palomar-registry.org/entries/PALOMAR-2026-09-19-000002-v3.json",
+      "status": "200",
+      "when": "2026-12-17T09:03:07.452960+00:00",
+      "bytes": 15854,
+      "sha256": "5c481125b56b7148b2e8c50ec7dd18bf96d61e7866ac106fcf47a7775619c04b",
+      "key": "full-PALOMAR-2026-09-19-000002"
+    },
+    {
+      "url": "https://data.palomar-registry.org/entries/PALOMAR-2026-09-21-000001-v1.json",
+      "status": "200",
+      "when": "2026-12-17T09:03:07.876567+00:00",
+      "bytes": 12474,
+      "sha256": "86d7b01aa258f519ed009102fd5898644f6b243b19b3f5afe14c369be42ebbb5",
+      "key": "full-PALOMAR-2026-09-21-000001"
+    },
+    {
+      "url": "https://data.palomar-registry.org/entries/PALOMAR-2026-09-25-000007-v1.json",
+      "status": "200",
+      "when": "2026-12-17T09:03:08.108621+00:00",
+      "bytes": 20432,
+      "sha256": "e0eb2dae0fb2e12418a32d5a30a152367735a9b73c14f950628156e4a14d3451",
+      "key": "full-PALOMAR-2026-09-25-000007"
+    },
+    {
+      "url": "https://data.palomar-registry.org/entries/PALOMAR-2026-09-30-000036-v1.json",
+      "status": "200",
+      "when": "2026-12-17T09:03:08.331382+00:00",
+      "bytes": 14360,
+      "sha256": "58cb37ebf86d0c664795854f3b2c07e5bc4915f4bda56b8748befa982caf9d9d",
+      "key": "full-PALOMAR-2026-09-30-000036"
+    },
+    {
+      "url": "https://data.palomar-registry.org/entries/PALOMAR-2026-10-03-000001-v2.json",
+      "status": "200",
+      "when": "2026-12-17T09:03:08.666899+00:00",
+      "bytes": 13944,
+      "sha256": "bf869467d32de3c2f49db7c1b25a1cc27691d8584d044f148de8d0b668b269cc",
+      "key": "full-PALOMAR-2026-10-03-000001"
+    },
+    {
+      "url": "https://data.palomar-registry.org/entries/PALOMAR-2026-10-08-000002-v1.json",
+      "status": "200",
+      "when": "2026-12-17T09:03:08.911790+00:00",
+      "bytes": 13621,
+      "sha256": "0f6f5b2fa205dc3c155c07cd1f69c5960fd952d75847796ddd85dbb97f948a89",
+      "key": "full-PALOMAR-2026-10-08-000002"
+    },
+    {
+      "url": "https://data.palomar-registry.org/entries/PALOMAR-2026-10-09-000001-v1.json",
+      "status": "200",
+      "when": "2026-12-17T09:03:09.179153+00:00",
+      "bytes": 11658,
+      "sha256": "2ffdd59b9186c8945180e56e74229ae266829971fe2fefc7d80800e84bd05b32",
+      "key": "full-PALOMAR-2026-10-09-000001"
+    },
+    {
+      "url": "https://data.palomar-registry.org/entries/PALOMAR-2026-10-09-000004-v2.json",
+      "status": "200",
+      "when": "2026-12-17T09:03:09.430225+00:00",
+      "bytes": 12087,
+      "sha256": "bee851c395e2fd2a3d99a1a17ff788c283d3f6ef5c9f2dc4895b885538cd1248",
+      "key": "full-PALOMAR-2026-10-09-000004"
+    },
+    {
+      "url": "https://data.palomar-registry.org/entries/PALOMAR-2026-10-14-000002-v1.json",
+      "status": "200",
+      "when": "2026-12-17T09:03:09.718084+00:00",
+      "bytes": 12696,
+      "sha256": "a238dada625e9f334b2b659ceadbe6740df5fca7655354fb46b1ede9f2c1bde8",
+      "key": "full-PALOMAR-2026-10-14-000002"
+    },
+    {
+      "url": "https://data.palomar-registry.org/entries/PALOMAR-2026-10-17-000006-v1.json",
+      "status": "200",
+      "when": "2026-12-17T09:03:10.006912+00:00",
+      "bytes": 12183,
+      "sha256": "e0258723d79fee52437767661f67499df0c1051d551fed7274e8b9fe4a91817a",
+      "key": "full-PALOMAR-2026-10-17-000006"
+    },
+    {
+      "url": "https://data.palomar-registry.org/entries/PALOMAR-2026-10-19-000005-v1.json",
+      "status": "200",
+      "when": "2026-12-17T09:03:10.274574+00:00",
+      "bytes": 16899,
+      "sha256": "26bd1e99e9249fedbda15dc628af43a11754ed64b896f179e403d4d2059e8122",
+      "key": "full-PALOMAR-2026-10-19-000005"
+    },
+    {
+      "url": "https://data.palomar-registry.org/entries/PALOMAR-2026-10-19-000019-v1.json",
+      "status": "200",
+      "when": "2026-12-17T09:03:10.510606+00:00",
+      "bytes": 12838,
+      "sha256": "d16921b35c0df9c614c1d1e14e51820ccd543253396128d5a95e5237db59b7d2",
+      "key": "full-PALOMAR-2026-10-19-000019"
+    },
+    {
+      "url": "https://data.palomar-registry.org/entries/PALOMAR-2026-10-27-000013-v1.json",
+      "status": "200",
+      "when": "2026-12-17T09:03:10.774719+00:00",
+      "bytes": 11059,
+      "sha256": "83277f758ca051490c0b359a9b3ad59bf3ad60f3350192107d6d5214da745262",
+      "key": "full-PALOMAR-2026-10-27-000013"
+    },
+    {
+      "url": "https://data.palomar-registry.org/entries/PALOMAR-2026-10-27-000021-v1.json",
+      "status": "200",
+      "when": "2026-12-17T09:03:11.012409+00:00",
+      "bytes": 14331,
+      "sha256": "ad4785c3fe594bb8d7fbefc5c7996754cb38f79d35516b40dd35d32401c9bb2d",
+      "key": "full-PALOMAR-2026-10-27-000021"
+    },
+    {
+      "url": "https://data.palomar-registry.org/entries/PALOMAR-2026-10-29-000016-v1.json",
+      "status": "200",
+      "when": "2026-12-17T09:03:11.275535+00:00",
+      "bytes": 15310,
+      "sha256": "6830f97f847f18e44a320c5ccfbf2cd42145921f0c29d46a7e6f14a77f87831a",
+      "key": "full-PALOMAR-2026-10-29-000016"
+    },
+    {
+      "url": "https://data.palomar-registry.org/entries/PALOMAR-2026-10-30-000009-v1.json",
+      "status": "200",
+      "when": "2026-12-17T09:03:11.514947+00:00",
+      "bytes": 14633,
+      "sha256": "365506751ea0d64905fa8743d40de0a44d46a4744df4702b3fd6434226dc5a3a",
+      "key": "full-PALOMAR-2026-10-30-000009"
+    },
+    {
+      "url": "https://data.palomar-registry.org/entries/PALOMAR-2026-11-01-000014-v2.json",
+      "status": "200",
+      "when": "2026-12-17T09:03:11.815991+00:00",
+      "bytes": 15476,
+      "sha256": "70fc10b924d2b5e526646eff6f1aa4d6ba014b630d142787c1ba51b42c0f1c82",
+      "key": "full-PALOMAR-2026-11-01-000014"
+    },
+    {
+      "url": "https://data.palomar-registry.org/entries/PALOMAR-2026-11-04-000005-v1.json",
+      "status": "200",
+      "when": "2026-12-17T09:03:12.170742+00:00",
+      "bytes": 12570,
+      "sha256": "5532eeb6ca7523ba3552c2a29428ccc1aec4d8bf1efd4776cdc2cc0d017f59ec",
+      "key": "full-PALOMAR-2026-11-04-000005"
+    },
+    {
+      "url": "https://data.palomar-registry.org/entries/PALOMAR-2026-11-06-000012-v1.json",
+      "status": "200",
+      "when": "2026-12-17T09:03:12.410714+00:00",
+      "bytes": 13213,
+      "sha256": "b9ef4089de007571d0fbda60465a756a3261c59c47d8836652b47fe494fd9446",
+      "key": "full-PALOMAR-2026-11-06-000012"
+    },
+    {
+      "url": "https://data.palomar-registry.org/entries/PALOMAR-2026-11-07-000004-v1.json",
+      "status": "200",
+      "when": "2026-12-17T09:03:12.736696+00:00",
+      "bytes": 12720,
+      "sha256": "9e425fbd7ac1650e0296a72d7df395223d723c3d4694d08b64a1466670ef13db",
+      "key": "full-PALOMAR-2026-11-07-000004"
+    },
+    {
+      "url": "https://data.palomar-registry.org/entries/PALOMAR-2026-11-07-000013-v1.json",
+      "status": "200",
+      "when": "2026-12-17T09:03:13.219243+00:00",
+      "bytes": 14462,
+      "sha256": "f9fa62f94ad2b1d737bbb9e548ba907e83ceecd9534d83c9e0aee7f892fe2871",
+      "key": "full-PALOMAR-2026-11-07-000013"
+    },
+    {
+      "url": "https://data.palomar-registry.org/entries/PALOMAR-2026-11-08-000008-v1.json",
+      "status": "200",
+      "when": "2026-12-17T09:03:13.488874+00:00",
+      "bytes": 10822,
+      "sha256": "5adea84ef6bb7c53724b85a9180aeee415bff53ede092b36a3164cfa90001e9f",
+      "key": "full-PALOMAR-2026-11-08-000008"
+    },
+    {
+      "url": "https://data.palomar-registry.org/entries/PALOMAR-2026-11-09-000009-v1.json",
+      "status": "200",
+      "when": "2026-12-17T09:03:13.703107+00:00",
+      "bytes": 10815,
+      "sha256": "c2fc6171c88f73d9a07a93c87d552229618d6530db11cac2ca03ec97b9dc5923",
+      "key": "full-PALOMAR-2026-11-09-000009"
+    },
+    {
+      "url": "https://data.palomar-registry.org/entries/PALOMAR-2026-11-10-000001-v1.json",
+      "status": "200",
+      "when": "2026-12-17T09:03:14.063758+00:00",
+      "bytes": 27300,
+      "sha256": "8cca04ec065615040b5a8481e7a6079480edb4a46f2a035b348e6cb36130b40d",
+      "key": "full-PALOMAR-2026-11-10-000001"
+    },
+    {
+      "url": "https://data.palomar-registry.org/entries/PALOMAR-2026-11-19-000030-v1.json",
+      "status": "200",
+      "when": "2026-12-17T09:03:14.389617+00:00",
+      "bytes": 12939,
+      "sha256": "5bf5adb65e7994a2fd9c8406f7fcdd765e1c802daeab25941b12de5a550173dd",
+      "key": "full-PALOMAR-2026-11-19-000030"
+    },
+    {
+      "url": "https://data.palomar-registry.org/entries/PALOMAR-2026-11-20-000019-v1.json",
+      "status": "200",
+      "when": "2026-12-17T09:03:14.710576+00:00",
+      "bytes": 15128,
+      "sha256": "dd8d83f5feee936136d7b589631f59f7a83a2878cbd3366972cea945ab5cd696",
+      "key": "full-PALOMAR-2026-11-20-000019"
+    },
+    {
+      "url": "https://data.palomar-registry.org/entries/PALOMAR-2026-11-20-000023-v1.json",
+      "status": "200",
+      "when": "2026-12-17T09:03:14.960779+00:00",
+      "bytes": 13526,
+      "sha256": "f72c86b975fabcd118c8ceaa2c0a9926fc73fa2bbb4b0f4f4ccd8face49a848b",
+      "key": "full-PALOMAR-2026-11-20-000023"
+    },
+    {
+      "url": "https://data.palomar-registry.org/entries/PALOMAR-2026-11-20-000024-v1.json",
+      "status": "200",
+      "when": "2026-12-17T09:03:15.293098+00:00",
+      "bytes": 19374,
+      "sha256": "0e074ff24314c4f4e6710a997b3313343644bed66a31faadab95859023ce3d66",
+      "key": "full-PALOMAR-2026-11-20-000024"
+    },
+    {
+      "url": "https://data.palomar-registry.org/entries/PALOMAR-2026-11-21-000005-v1.json",
+      "status": "200",
+      "when": "2026-12-17T09:03:15.549623+00:00",
+      "bytes": 16581,
+      "sha256": "5707c106ea448fce10683a7aac395cd8ab1567f978d696934f6674bcecd272bf",
+      "key": "full-PALOMAR-2026-11-21-000005"
+    },
+    {
+      "url": "https://data.palomar-registry.org/entries/PALOMAR-2026-11-22-000033-v1.json",
+      "status": "200",
+      "when": "2026-12-17T09:03:15.884672+00:00",
+      "bytes": 12063,
+      "sha256": "82b1eb828383179e7859a1fc31188f59fee58e87c22617569b50f61fd8d7f156",
+      "key": "full-PALOMAR-2026-11-22-000033"
+    },
+    {
+      "url": "https://data.palomar-registry.org/entries/PALOMAR-2026-11-23-000009-v1.json",
+      "status": "200",
+      "when": "2026-12-17T09:03:16.124684+00:00",
+      "bytes": 14645,
+      "sha256": "8a0172da9689e9388b85fcd0bd7c3e54f458c710c495c16e94d6e16f82796757",
+      "key": "full-PALOMAR-2026-11-23-000009"
+    },
+    {
+      "url": "https://data.palomar-registry.org/entries/PALOMAR-2026-11-23-000013-v1.json",
+      "status": "200",
+      "when": "2026-12-17T09:03:16.358193+00:00",
+      "bytes": 10986,
+      "sha256": "298092b73580d1ce26ae1711f23bb3dc6f496a3f688eae6ded8540c4a8afb34b",
+      "key": "full-PALOMAR-2026-11-23-000013"
+    },
+    {
+      "url": "https://data.palomar-registry.org/entries/PALOMAR-2026-11-23-000015-v1.json",
+      "status": "200",
+      "when": "2026-12-17T09:03:16.578629+00:00",
+      "bytes": 12070,
+      "sha256": "32b11b63887361d82f120ff456176fab9d8f7f618551bc56e0a9b172f10d3a17",
+      "key": "full-PALOMAR-2026-11-23-000015"
+    },
+    {
+      "url": "https://data.palomar-registry.org/entries/PALOMAR-2026-11-23-000021-v1.json",
+      "status": "200",
+      "when": "2026-12-17T09:03:16.926550+00:00",
+      "bytes": 11904,
+      "sha256": "7a59e06a170fe4ca437c2cfef731e22aac955ad3ddff45af5d3e3dc878b57721",
+      "key": "full-PALOMAR-2026-11-23-000021"
+    },
+    {
+      "url": "https://data.palomar-registry.org/entries/PALOMAR-2026-11-26-000001-v1.json",
+      "status": "200",
+      "when": "2026-12-17T09:03:17.289240+00:00",
+      "bytes": 11518,
+      "sha256": "61904fee0578875dcf47864da9a0fa4ebcea192e3cba8a4115aeac8d6ec42a78",
+      "key": "full-PALOMAR-2026-11-26-000001"
+    },
+    {
+      "url": "https://data.palomar-registry.org/entries/PALOMAR-2026-11-26-000017-v1.json",
+      "status": "200",
+      "when": "2026-12-17T09:03:17.714668+00:00",
+      "bytes": 15114,
+      "sha256": "91d681466235bb0b624b34ae33623f7f085912d805d204237af56914368e331a",
+      "key": "full-PALOMAR-2026-11-26-000017"
+    },
+    {
+      "url": "https://data.palomar-registry.org/entries/PALOMAR-2026-11-26-000018-v1.json",
+      "status": "200",
+      "when": "2026-12-17T09:03:18.104516+00:00",
+      "bytes": 30562,
+      "sha256": "a82b9387c72853a3af9c1d541dfe60ea1120361b9d58924591b94aec51fb9412",
+      "key": "full-PALOMAR-2026-11-26-000018"
+    },
+    {
+      "url": "https://data.palomar-registry.org/entries/PALOMAR-2026-11-27-000012-v1.json",
+      "status": "200",
+      "when": "2026-12-17T09:03:18.563558+00:00",
+      "bytes": 13300,
+      "sha256": "8d944563061b3a90b6d572d52249ce9d64fb52eb010a575b2cdddc833a247ca1",
+      "key": "full-PALOMAR-2026-11-27-000012"
+    }
+  ]
+}

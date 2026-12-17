@@ -1,0 +1,23 @@
+diestel_interface contains zero project constants in its public statement
+diestel_statement_checked contains zero project constants in its public statement
+diestel_problem_four contains zero project constants in its public statement
+diestel_problem_four_complex contains zero project constants in its public statement
+diestel_counterexample contains zero project constants in its public statement
+diestel_no_quotient_extraction contains zero project constants in its public statement
+diestel_no_quotient_completeness contains zero project constants in its public statement
+diestel_interface uses [propext, Classical.choice, Quot.sound]
+diestel_statement_checked uses [propext, Classical.choice, Quot.sound]
+diestel_problem_four uses [propext, Classical.choice, Quot.sound]
+diestel_problem_four_complex uses [propext, Classical.choice, Quot.sound]
+diestel_counterexample uses [propext, Classical.choice, Quot.sound]
+diestel_no_quotient_extraction uses [propext, Classical.choice, Quot.sound]
+diestel_no_quotient_completeness uses [propext, Classical.choice, Quot.sound]
+Diestel.Row.groth uses [propext, Classical.choice, Quot.sound]
+Diestel.Grid.instComplete uses [propext, Classical.choice, Quot.sound]
+Diestel.Grid.groth uses [propext, Classical.choice, Quot.sound]
+Diestel.Grid.not_groth_bidual uses [propext, Classical.choice, Quot.sound]
+Diestel.Grid.l1_retract uses [propext, Classical.choice, Quot.sound]
+Diestel.Grid.projOne_idem uses [propext, Classical.choice, Quot.sound]
+Diestel.Grid.projOne_norm uses [propext, Classical.choice, Quot.sound]
+Diestel.Grid.quotient_l1 uses [propext, Classical.choice, Quot.sound]
+Diestel.Grid.not_groth_quotient uses [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,16 @@
+Start 2026-12-17T09:17:49.660411+00:00
+Verified proof.ndjson.zst with SHA-256 d06500d6fa5e3dd9141768d01fd72ec966c5fb9c5e8a553766cdcfd0a9c914ed.
+Verified proof.ndjson with SHA-256 88c29ef0a15ad382c10b940779722d0d7c1634db4fe19c8cca0a339f6664d991.
+leanchecker exited with 0.
+Lean default kernel accepts the solution
+leanchecker-paranoid exited with 0.
+Lean default kernel accepts the solution
+lean4lean exited with 0.
+checked 30702 declarations
+nanoda_bin exited with 0.
+Checked 32336 declarations with no errors
+con-leche exited with 0.
+con-leche: accepted 30705 declarations (--verified)
+con-ron exited with 0.
+con-ron: accepted 30705 declarations (--verified)
+Portable replay passed at 2026-12-17T09:19:05.332950+00:00.

@@ -1,0 +1,55 @@
+theorem diestel_problem_four :
+  let G :
+    (forall (E : Type 0) [inst._@.Interface.3866684836._hygCtx._hyg.312 : NormedAddCommGroup E]
+      [inst._@.Interface.3866684836._hygCtx._hyg.315 : NormedSpace Real E],
+    Sort 0) :=
+    fun (Y : Type 0) [inst._@.Interface.3866684836._hygCtx._hyg.153 : NormedAddCommGroup Y]
+      [inst._@.Interface.3866684836._hygCtx._hyg.156 : NormedSpace Real Y] =>
+    forall (φ : Nat → ContinuousLinearMap (RingHom.id Real) Y Real)
+      (φ₀ : ContinuousLinearMap (RingHom.id Real) Y Real),
+    (forall (y : Y),
+      Filter.Tendsto (fun (n : Nat) => DFunLike.coe (φ n) y) Filter.atTop
+        (nhds (DFunLike.coe φ₀ y))) →
+    (forall (ψ :
+        ContinuousLinearMap (RingHom.id Real) (ContinuousLinearMap (RingHom.id Real) Y Real) Real),
+    Filter.Tendsto (fun (n : Nat) => DFunLike.coe ψ (φ n)) Filter.atTop
+      (nhds (DFunLike.coe ψ φ₀)));
+  Not
+    (forall (X : Type 0) [inst._@.Bidual.15597968._hygCtx._hyg.137 : NormedAddCommGroup X]
+      [inst._@.Bidual.15597968._hygCtx._hyg.140 : NormedSpace Real X]
+      [inst._@.Bidual.15597968._hygCtx._hyg.146 : CompleteSpace X],
+    G X → G
+      (ContinuousLinearMap (RingHom.id Real) (ContinuousLinearMap (RingHom.id Real) X Real) Real)) :=
+  _
+
+theorem diestel_problem_four_complex :
+  let G :
+    (forall (E : Type 0) [inst._@.Bidual.ComplexDual.3061471808._hygCtx._hyg.3 : NormedAddCommGroup E]
+      [inst._@.Bidual.ComplexDual.3061471808._hygCtx._hyg.6 : NormedSpace Complex E],
+    Sort 0) :=
+    fun (E : Type 0) [inst._@.Bidual.ComplexSpace.292485280._hygCtx._hyg.4 : NormedAddCommGroup E]
+      [inst._@.Bidual.ComplexSpace.292485280._hygCtx._hyg.7 : NormedSpace Complex E] =>
+    forall (f : Nat → ContinuousLinearMap (RingHom.id Complex) E Complex)
+      (g : ContinuousLinearMap (RingHom.id Complex) E Complex),
+    (forall (x : E),
+      Filter.Tendsto (fun (n : Nat) => DFunLike.coe (f n) x) Filter.atTop (nhds (DFunLike.coe g x))) →
+    (forall (z :
+        ContinuousLinearMap (RingHom.id Complex) (ContinuousLinearMap (RingHom.id Complex) E Complex)
+          Complex),
+    Filter.Tendsto (fun (n : Nat) => DFunLike.coe z (f n)) Filter.atTop (nhds (DFunLike.coe z g)));
+  Not
+    (forall (X : Type 0) [inst._@.Bidual.ComplexSpace.292485280._hygCtx._hyg.137 : NormedAddCommGroup X]
+      [inst._@.Bidual.ComplexSpace.292485280._hygCtx._hyg.140 : NormedSpace Complex X]
+      [inst._@.Bidual.ComplexSpace.292485280._hygCtx._hyg.146 : CompleteSpace X],
+    G X → G
+      (ContinuousLinearMap (RingHom.id Complex) (ContinuousLinearMap (RingHom.id Complex) X Complex)
+        Complex)) :=
+  _
+
+axiom propext {a b : Sort 0} : Iff a b → Eq a b
+
+axiom Quot.sound.{u} {α : Sort u} {r : α → α → Sort 0} {a b : α} :
+  r a b → Eq (Quot.mk r a) (Quot.mk r b)
+
+axiom Classical.choice.{u} {α : Sort u} : Nonempty α → α
+

@@ -1,0 +1,39 @@
+{
+  "checked": "2026-12-17 08:58:55 UTC",
+  "revisions": [
+    {
+      "ref": "ef053c4f0a8614bc471c3d8267e6d159131ddd4d",
+      "urls": [
+        {
+          "path": "statements/mo-149326.lean",
+          "sha": "c3ccaab1fbcab93255634cabcc1ab0ba44237c49",
+          "url": "https://github.com/lefttosolve2/open-math-agents/blob/ef053c4f0a8614bc471c3d8267e6d159131ddd4d/statements/mo-149326.lean",
+          "sha256": "6310771a0b4a4b525300294e480b96650113cd421e188d7551b9a5bf9465b1e0"
+        },
+        {
+          "path": "reductions/mo-149326.R1.lean",
+          "sha": "e5e31198b04b75e8cf27f671ab07ca2e143420fd",
+          "url": "https://github.com/lefttosolve2/open-math-agents/blob/ef053c4f0a8614bc471c3d8267e6d159131ddd4d/reductions/mo-149326.R1.lean",
+          "sha256": "d138e1562d0a219aad8b35eca2dafa6fd5cb4338a4f2deae1c7181f1d3f0fdc7"
+        }
+      ]
+    },
+    {
+      "ref": "fb89ddea735918c342d4cb3ce4ce3f482e61bf1d",
+      "urls": [
+        {
+          "path": "statements/mo-149326.lean",
+          "sha": "c3ccaab1fbcab93255634cabcc1ab0ba44237c49",
+          "url": "https://github.com/lefttosolve2/open-math-agents/blob/fb89ddea735918c342d4cb3ce4ce3f482e61bf1d/statements/mo-149326.lean",
+          "sha256": "6310771a0b4a4b525300294e480b96650113cd421e188d7551b9a5bf9465b1e0"
+        },
+        {
+          "path": "reductions/mo-149326.R1.lean",
+          "sha": "e5e31198b04b75e8cf27f671ab07ca2e143420fd",
+          "url": "https://github.com/lefttosolve2/open-math-agents/blob/fb89ddea735918c342d4cb3ce4ce3f482e61bf1d/reductions/mo-149326.R1.lean",
+          "sha256": "d138e1562d0a219aad8b35eca2dafa6fd5cb4338a4f2deae1c7181f1d3f0fdc7"
+        }
+      ]
+    }
+  ]
+}

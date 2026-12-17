@@ -1,0 +1,32 @@
+Start 2026-12-17T09:05:46.798762+00:00
+Scanned 29 Lean source files. Zero matches for all forbidden strings.
+The standalone interface imports only Mathlib.
+Running toolchain
+toolchain exited with 0 after 0.1 seconds.
+Running build
+build exited with 0 after 105.6 seconds.
+All compiled modules have the required options.
+Matched all 9 dependency revisions in the manifest.
+Running audit
+audit exited with 0 after 9.8 seconds.
+Running printed-axioms
+printed-axioms exited with 0 after 9.4 seconds.
+Running export
+export exited with 0 after 12.0 seconds.
+Portable export contains 12 requested theorem bodies and ['Classical.choice', 'Quot.sound', 'propext'].
+Running kernel-export
+kernel-export exited with 0 after 17.6 seconds.
+Running kernel-hardened
+kernel-hardened exited with 0 after 20.0 seconds.
+Running lean4lean
+lean4lean exited with 0 after 21.9 seconds.
+Running nanoda
+nanoda exited with 0 after 10.0 seconds.
+Running con-leche
+con-leche exited with 0 after 3.3 seconds.
+Running con-ron
+con-ron exited with 0 after 1.9 seconds.
+Running kernel-fresh
+kernel-fresh exited with 0 after 177.1 seconds.
+All requested checks passed at 2026-12-17T09:12:16.447254+00:00.
+Both exports match byte for byte.

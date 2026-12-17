@@ -1,0 +1,653 @@
+\documentclass[11pt]{article}
+\ifdefined\pdftrailerid\pdftrailerid{}\fi
+\ifdefined\pdfinfoomitdate\pdfinfoomitdate=1\fi
+\usepackage[margin=1in,letterpaper]{geometry}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb,amsthm,booktabs,microtype,xcolor}
+\definecolor{ink}{RGB}{19,67,103}
+\usepackage[colorlinks=true,urlcolor=ink,citecolor=ink,linkcolor=ink,
+  pdftitle={A Grothendieck space with a non-Grothendieck bidual},pdfauthor={Ali Uyar}]{hyperref}
+\usepackage{bookmark}
+\newcommand{\doilink}[1]{\href{https://doi.org/#1}{doi:\nolinkurl{#1}}}
+\newcommand{\doi}[2]{\href{https://doi.org/#1}{#2}}
+\emergencystretch=2em
+\raggedbottom
+\clubpenalty=8000
+\widowpenalty=8000
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+
+\newcommand{\N}{\mathbb N}
+\newcommand{\R}{\mathbb R}
+\newcommand{\C}{\mathbb C}
+\newcommand{\U}{\mathcal U}
+\newcommand{\norm}[1]{\lVert #1\rVert}
+\newcommand{\abs}[1]{\lvert #1\rvert}
+\newcommand{\one}{\mathbf 1}
+\newcommand{\linf}{\ell_\infty}
+\newcommand{\lone}{\ell_1}
+\newcommand{\topic}[1]{\par\medskip\noindent\textbf{#1}\quad}
+\newcommand{\repolink}{https://github.com/aliuyar1234/diestel-1973-grothendieck-bidual-lean4}
+
+\title{\textbf{A Grothendieck space with a\\non-Grothendieck bidual}\\[4pt]
+\large A negative answer to Diestel's fourth problem}
+\author{Ali Uyar\\
+\small Independent Researcher, Austria\\
+\small \href{https://orcid.org/0009-0005-7490-8446}{ORCID 0009-0005-7490-8446}
+\quad $\cdot$ \quad \href{https://aliuyar.dev/math/diestel-grothendieck-bidual/}{aliuyar.dev}}
+\date{17 December 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+We construct a real Grothendieck space whose bidual contains an isometric
+copy of $\lone$ complemented by a projection of norm one. The quotient of
+the bidual by the original space also contains a complemented copy of
+$\lone$. This answers Diestel's fourth problem negatively in ZFC. A
+complexification gives the same negative answer over the complex field.
+A Lean~4 formalization includes the construction and a self-contained
+proof of the classical Grothendieck theorem on bounded scalar sequences
+used in the argument.
+\end{abstract}
+
+\noindent\small\textbf{MSC 2020.} 46B20, 46B10, 46B45. \quad
+\textbf{Keywords.} Grothendieck spaces, biduals, weak$^*$ convergence, complemented $\lone$.\par
+\noindent\textbf{Preprint and Lean sources.} \doilink{10.5281/zenodo.25322788}
+\quad $\cdot$ \quad \href{\repolink}{Lean sources and verification}.\par
+\medskip\noindent\textbf{Status.} Lean 4 checks the main theorems end to end using only the standard axioms \texttt{propext}, \texttt{Classical.choice}, and \texttt{Quot.sound}. Independent human peer review is pending.\par\normalsize
+
+\section{The question}
+
+A Banach space $E$ is \emph{Grothendieck} if every weak$^*$ convergent
+sequence in $E^*$ converges weakly. Equivalently, whenever $f_n,f\in E^*$,
+\[
+  f_n(x)\longrightarrow f(x)\quad(x\in E)
+  \quad\Longrightarrow\quad
+  z(f_n)\longrightarrow z(f)\quad(z\in E^{**}).
+\]
+Here and throughout the paper the dual consists of continuous linear
+functionals. We write $J_E:E\to E^{**}$ for the canonical embedding.
+
+In 1973 Diestel asked if this property passes from $E$ to $E^{**}$
+\cite[Problem~4, p.~105]{D}. González and Kania recorded the question
+again as Problem~7 in their survey \cite{GK}. It also appears as
+MathOverflow question 149326 \cite{MO}.
+
+\begin{theorem}\label{main}
+There exist a real Grothendieck space $X$ and linear contractions
+\[
+  \lone \xrightarrow{\ I\ } X^{**} \xrightarrow{\ R\ } \lone,\qquad
+  RI=\operatorname{id}_{\lone},
+\]
+where $I$ is an isometry and $\norm{R}=1$. In particular $X^{**}$
+fails the Grothendieck property. The space $X^{**}/J_X X$ also has
+$\lone$ as a complemented subspace. There is a complex Grothendieck
+space with a non-Grothendieck complex bidual.
+\end{theorem}
+
+\topic{Idea.}
+Johnson's construction \cite[p.~303]{J} yields a complemented copy of
+$\lone$ in the bounded sum of the spaces $\ell_1^n$. The corresponding
+$c_0$-sum has this bounded sum as its bidual, but already has a
+complemented $c_0$ in the original space. The difficulty is to retain
+the column estimates behind Johnson's example while making the original
+space Grothendieck. We put a copy of $\linf$ in each row. Late entries in
+an old row are controlled by an extra weighted coordinate. Initial segments
+of ones escape this weight, and their bidual limits recover $\lone$.
+
+\section{The array space}
+
+We work over $\R$ until Section~\ref{complex}. Let $\N=\{0,1,\ldots\}$,
+let $B=\linf(\N,\R)$, and let $\U$ be the set of free ultrafilters on
+$\N$. For $v\in B$, write $u(v)=\lim_{j\to u}v(j)$. Such limits exist
+by compactness of bounded closed intervals. They are linear, have norm
+one, and agree with ordinary limits when the latter exist. We use the
+fact that every infinite subset of $\N$ belongs to some $u\in\U$.
+
+For row $i$, column $k$ and $u\in\U$, define
+\begin{equation}\label{entry}
+  a_{ik}^{u}(v)=
+  \begin{cases}
+  0 & k<i,\\
+  2^i u(v) & k=i,\\
+  v(k-i-1) & k>i.
+  \end{cases}
+\end{equation}
+Thus the first three rows of an array $x=(x_i)_{i\ge0}$ with $x_i\in B$
+give the following readings for fixed $u_i\in\U$.
+\[
+ \begin{pmatrix}
+ u_0(x_0)&x_0(0)&x_0(1)&x_0(2)&x_0(3)&\cdots\\
+ 0&2u_1(x_1)&x_1(0)&x_1(1)&x_1(2)&\cdots\\
+ 0&0&4u_2(x_2)&x_2(0)&x_2(1)&\cdots
+ \end{pmatrix}
+\]
+A test $t$ consists of a finite set $K$ of columns, pairwise disjoint
+finite sets $F_k$ of rows for $k\in K$, and a choice of $u_i\in\U$ for
+each row used. The disjointness means that a row contributes to at most
+one column. Put
+\begin{equation}\label{norm}
+ L_k^t(x)=\sum_{i\in F_k}\abs{a_{ik}^{u_i}(x_i)},\qquad
+ \norm{x}=\sup_t\left(\sum_{k\in K}L_k^t(x)^2\right)^{1/2}.
+\end{equation}
+Let $X$ be the space of all such arrays of finite norm.
+
+\begin{lemma}\label{space}
+$X$ is a Banach space. Its row maps $\pi_i x=x_i$ have norm at most
+one. Inserting a row $v$ at $i$ and zeros elsewhere defines a bounded map
+$J_i:B\to X$ with
+\[
+ \norm{J_i v}=\max\bigl\{\norm{v}_\infty,\,
+       2^i\sup_{u\in\U}\abs{u(v)}\bigr\}.
+\]
+\end{lemma}
+\begin{proof}
+Each test defines a seminorm by the Euclidean triangle inequality.
+Single-entry tests show $\norm{x_i}_\infty\le\norm{x}$. Since no test
+uses row $i$ twice, its largest possible contribution on $J_i v$ is the
+supremum of the single readings. This proves the formula.
+
+Let $(x^n)$ be Cauchy. Each $x_i^n$ has a limit $x_i$ in $B$. For
+$\varepsilon>0$, choose $N$ such that $\norm{x^m-x^n}<\varepsilon$
+for $m,n\ge N$. In each fixed test on $x^m-x^n$, pass to the limit in
+$n$ by continuity of the finitely many readings. Taking the supremum
+now gives $\norm{x^m-x}\le\varepsilon$ for $m\ge N$. In particular,
+$x\in X$ and $x^m\to x$ in norm.
+\end{proof}
+
+\section{Estimates at a cut between rows}\label{block}
+
+Let $P_m$ keep the rows $i<m$ and let $Q_m=1-P_m$. Deleting rows can
+only decrease each load in \eqref{norm}, so both maps are contractions.
+The two estimates below use different features of the norm.
+
+\begin{lemma}\label{lower}
+For $x\in X$ and $m\in\N$ we have
+\begin{equation}\label{cut}
+  \norm{P_mx}^2+\norm{Q_mx}^2\le\norm{x}^2.
+\end{equation}
+Consequently $P_mx\to x$ in norm.
+\end{lemma}
+\begin{proof}
+Take arbitrary tests on $P_mx$ and $Q_mx$. Discard the zero rows on
+the wrong side of each cut. Use the union of the column sets and, in
+each column, the union of the two assigned row sets. A row is still
+used at most once. In shared columns the loads add, so the square of
+the new load dominates the sum of the two squares. Taking the two
+suprema gives \eqref{cut}.
+
+For any $\varepsilon>0$ a single test has sum of squares greater than
+$\norm{x}^2-\varepsilon^2$. Once $m$ exceeds all its row indices, the same
+test works on $P_mx$. By~\eqref{cut}, $\norm{Q_mx}<\varepsilon$.
+\end{proof}
+
+A vector in the unit ball satisfies
+\begin{equation}\label{cap}
+  2^i\abs{u(x_i)}\le1\qquad (i\in\N,\ u\in\U).
+\end{equation}
+So does a sum of such vectors with disjoint row supports, even if its
+norm has grown. This observation lets the next estimate be iterated.
+
+\begin{lemma}\label{upper}
+Suppose $x=P_mx$ satisfies \eqref{cap}. Some $N\ge m$ has the property
+that for every $y=Q_Ny$ of norm at most one,
+\begin{equation}\label{sep}
+  \norm{x+y}^2\le\norm{x}^2+9.
+\end{equation}
+\end{lemma}
+\begin{proof}
+For each $i<m$ the inequality $\abs{x_i(j)}\le 2\cdot2^{-i}$ holds
+eventually in $j$. Otherwise a free ultrafilter containing the exceptional
+set would contradict \eqref{cap}. As there are only finitely many old
+rows, take $N\ge m$ large enough that
+$\abs{a_{ik}^u(x_i)}\le2\cdot2^{-i}$ for every $k\ge N$, $i$ and $u$.
+
+Fix a test $t$ and abbreviate its loads by $L_k$. Columns $k<N$
+satisfy $L_k(y)=0$ by~\eqref{entry}. Every other load of $y$ is at most
+one. Since the $F_k$ are disjoint,
+\[
+ \sum_{k\in K}L_k(x)L_k(y)
+ \le\sum_{\substack{k\in K\\ k\ge N}}\sum_{i\in F_k}2\cdot2^{-i}
+ \le\sum_{i=0}^\infty2\cdot2^{-i}=4 .
+\]
+Expand $\sum_k (L_k(x)+L_k(y))^2$ and use $\norm{y}^2\le1$.
+Taking the supremum gives \eqref{sep}.
+\end{proof}
+
+\section{Why the array space is Grothendieck}
+
+The two successive approximation statements in the next lemma concern
+different duals. The second is what allows us to test a weak$^*$ null
+sequence using only finitely many rows at a time.
+
+\begin{lemma}\label{tails}
+For every $f\in X^*$ and $z\in X^{**}$,
+\[
+   \norm{Q_m^* f}\longrightarrow0,
+   \qquad
+   \norm{Q_m^{**} z}\longrightarrow0.
+\]
+\end{lemma}
+
+\begin{proof}
+Both sequences of norms are decreasing because the $Q_m$ are commuting
+nested contractions. Suppose first that $\norm{Q_m^*f}>\delta>0$ for
+every $m$. For each $m$ there is $y=Q_my$ of norm at most one with
+$f(y)>\delta$. By Lemma~\ref{lower} we may truncate $y$ to finitely many
+rows and retain the strict inequality.
+
+Start with $x=0$. Given a sum $x$ of previously chosen blocks, choose
+the next $y$ past the index $N$ of Lemma~\ref{upper}. All blocks have
+norm at most one and disjoint row supports, so \eqref{cap} holds for
+every sum. After $n$ choices, the sum $x_n$ satisfies
+\[
+  n\delta<f(x_n)\le\norm{f}\,\norm{x_n}
+       \le 3\norm{f}\sqrt n ,
+\]
+which is impossible for large $n$. Thus $P_m^* f\to f$ in norm.
+
+For $a=P_m^*a$ and $b=Q_m^*b$ in $X^*$, Cauchy--Schwarz and~\eqref{cut} give
+\begin{align*}
+ \abs{(a+b)(x)}
+ &\le \norm{a}\,\norm{P_mx}+\norm{b}\,\norm{Q_mx}\\
+ &\le (\norm{a}^2+\norm{b}^2)^{1/2}\norm{x}.
+\end{align*}
+If $\norm{Q_m^{**}z}>\delta>0$ for all $m$, choose $b=Q_m^*b$ in the
+dual unit ball with $z(b)>\delta$. The first step permits truncation to
+$P_k^*b$, $k\ge m$, preserving this inequality and the support condition.
+Choosing each new block after its predecessors gives $n$ blocks with
+sum $a_n$ satisfying $\norm{a_n}\le\sqrt n$ and $z(a_n)>n\delta$.
+This is the same contradiction.
+\end{proof}
+
+\begin{proposition}\label{positive}
+$X$ is Grothendieck.
+\end{proposition}
+\begin{proof}
+By subtraction it suffices to take $f_n\in X^*$ weak$^*$ null.
+Uniform boundedness gives $C=\sup_n\norm{f_n}<\infty$.
+For each fixed $i$, the sequence $J_i^* f_n$ is weak$^*$ null in $B^*$,
+hence weakly null by Grothendieck's theorem \cite{G}, proved below.
+As $P_m=\sum_{i<m}J_i\pi_i$, we get $z(P_m^*f_n)\to0$ for fixed $m$
+and $z\in X^{**}$, since each $z\circ\pi_i^*$ belongs to $B^{**}$.
+The remaining terms satisfy
+\[
+  \abs{z(Q_m^*f_n)}=\abs{(Q_m^{**}z)(f_n)}
+     \le C\norm{Q_m^{**}z}.
+\]
+Take the upper limit in $n$, then let $m\to\infty$ and apply
+Lemma~\ref{tails}.
+\end{proof}
+
+\section{Column limits and a projection}\label{signal}
+
+Fix $U\in\U$ and set $e_{ik}(x)=a_{ik}^{U}(x_i)$. A test with one
+column gives $\sum_{i\in F}\abs{e_{ik}(x)}\le\norm{x}$ for every finite
+$F\subset\N$. The same bound transfers to the bidual.
+
+\begin{lemma}\label{transfer}
+Suppose $h_i\in E^*$ on a real normed space $E$ and
+$\sum_{i\in F}\abs{h_i(x)}\le\norm{x}$ for all $x$ and all finite $F$.
+Then $\sum_{i\in F}\abs{z(h_i)}\le\norm{z}$ for all $z\in E^{**}$.
+\end{lemma}
+\begin{proof}
+Choose signs $\epsilon_i$ with $\epsilon_i z(h_i)=\abs{z(h_i)}$.
+The hypothesis gives $\norm{\sum_{i\in F}\epsilon_i h_i}\le1$.
+Apply $z$ to this sum.
+\end{proof}
+
+Define, for $z\in X^{**}$,
+\[
+  s_i(z)=\lim_{k\to U}z(e_{ik}),\qquad Rz=(s_i(z))_{i\ge0}.
+\]
+Applying Lemma~\ref{transfer} in column $k$ and passing to the common
+ultralimit gives $\sum_{i\in F}\abs{s_i(z)}\le\norm{z}$ for every finite
+$F$. Thus $R:X^{**}\to\lone$ is a linear contraction.
+
+\topic{Lifting the unit vectors.}
+Let $v_m=\one_{[0,m)}\in B$. Since every free ultrafilter vanishes on
+$v_m$, Lemma~\ref{space} gives $\norm{J_i v_m}\le1$. Define
+$\eta_i\in X^{**}$ by
+\[
+  \eta_i(f)=\lim_{m\to U} f(J_i v_m) \qquad(f\in X^*).
+\]
+For fixed $k>j$, $e_{jk}(J_i v_m)=\one_{\{i=j\}}$ once $m>k-j-1$. Thus
+\[
+   s_j(\eta_i)=\lim_{k\to U}\lim_{m\to U} e_{jk}(J_i v_m)=\one_{\{i=j\}} .
+\]
+The order of limits matters. With $m$ fixed, the entries eventually
+vanish in $k$, even when $i=j$. The map $Ia=\sum_i a_i\eta_i$ is a contraction from
+$\lone$ to $X^{**}$. Its series converges absolutely and $RI=1$ on
+the unit vectors, hence everywhere. Thus
+\[
+ \norm{a}_1=\norm{RIa}_1\le\norm{Ia}\le\norm{a}_1.
+\]
+It follows that $I$ is isometric and $IR$ is a projection of norm one.
+
+\topic{The failure of weak convergence.}
+The functionals $p_n=\sum_{i<n}s_i$ converge pointwise on $X^{**}$
+to $p=\sum_{i\ge0}s_i$, and all their norms are at most one.
+The functional $\Omega\in X^{(4)}$ defined by
+$\Omega(F)=\lim_{i\to U}F(\eta_i)$ satisfies
+\[
+  \Omega(p_n)=0\quad(n\in\N),\qquad \Omega(p)=1 .
+\]
+Indeed, $p_n(\eta_i)=\one_{\{i<n\}}$ and $p(\eta_i)=1$.
+This directly witnesses the failure of the Grothendieck property in
+$X^{**}$.
+
+\section{The quotient by the original space}\label{quotient}
+
+Write $Q=X^{**}/J_X X$ and let $q:X^{**}\to Q$ denote the quotient map.
+The range of $J_X$ is closed because $X$ is complete. There is a
+simple correction to $R$ that annihilates this range.
+
+\begin{proposition}\label{qprop}
+There are bounded linear maps $A:\lone\to Q$ and $S:Q\to\lone$ with
+$SA=1$. The space $Q$ is not Grothendieck.
+\end{proposition}
+\begin{proof}
+Put $b_i=s_i\circ J_X\in X^*$. Applying the bound on $R$ to $J_X x$
+shows $\sum_i\abs{b_i(x)}\le\norm{x}$. Lemma~\ref{transfer} implies
+that $Tz=(z(b_i))_i$ defines a contraction from $X^{**}$ into $\lone$.
+For any $j,m$ we have $b_i(J_jv_m)=0$, since the ordinary entries of a
+fixed finite segment vanish in late columns. Hence $T\eta_j=0$ and
+$TI=0$. Also $TJ_X=RJ_X$ by definition. We may therefore define
+\[
+  S(qz)=(R-T)z,\qquad A=qI.
+\]
+Both maps are bounded and $SA=1$. The map $AS$ is a bounded projection onto $A\lone$. Since $SA=1$, the
+map $A$ is an isomorphism onto this closed subspace.
+
+The functionals $p_n\circ IS$ on $Q$ converge pointwise to $p\circ IS$.
+For $F\in Q^*$ put $\Omega_Q(F)=\lim_{i\to U}F(q\eta_i)$. Since
+$ISq\eta_i=\eta_i$, this functional gives zero on every term and one on
+the pointwise limit.
+\end{proof}
+
+The online reduction of question 149326 \cite{R1} proposes two universal
+conditions on this quotient. Our example violates each condition separately.
+
+\topic{A weakly Cauchy sequence with no weak limit in $Q^*$.}
+Lemma~\ref{transfer} applied to $s_i$ on $X^{**}$ gives
+$\sum_i\abs{L(s_i)}\le\norm{L}$ for $L\in X^{(4)}$. Therefore $(p_n)$
+is weakly Cauchy, and so is $(p_n\circ IS)$. Any weak limit of the latter
+must equal its pointwise limit. This contradicts the test by $\Omega_Q$.
+
+\topic{A weak$^*$ null sequence with no weakly Cauchy subsequence.}
+List the finite subsets of $\N$ as $(D_j)_{j\ge0}$, allowing repetitions.
+Set $d_n(a)=\sum_{j:\, n\in D_j}a_j$ on $\lone$.
+For each fixed $j$, the condition $n\in D_j$ eventually fails.
+Since $\sum_j\abs{a_j}<\infty$, dominated convergence gives $d_n(a)\to0$.
+Hence $d_n\circ S$ is weak$^*$ null in $Q^*$. Fix any strictly increasing
+$\sigma:\N\to\N$. Choose $j_m$ with
+\[
+  D_{j_m}=\{\sigma(k): k<m,\ k\ \text{even}\}.
+\]
+Writing $e^{(j)}$ for the unit vectors of $\lone$, define a functional
+$\Lambda\in Q^{**}$ by $\Lambda(F)=\lim_{m\to U}F(Ae^{(j_m)})$.
+Injectivity of $\sigma$ gives
+\[
+  \Lambda(d_{\sigma(k)}\circ S)=\lim_{m\to U}\one_{\{\sigma(k)\in D_{j_m}\}}
+      =\one_{\{k\text{ even}\}}.
+\]
+Thus the chosen subsequence is not weakly Cauchy.
+
+\section{The complex scalar field}\label{complex}
+
+We give the change of scalars explicitly. For a complex Banach space
+$E$ let $E_{\R}$ denote the same space with real scalar multiplication.
+Taking real parts identifies $(E^*)_{\R}$ with $(E_{\R})^*$ by a
+bounded real-linear isomorphism. Its inverse is
+\begin{equation}\label{extend}
+    f\longmapsto \widetilde f,\qquad
+    \widetilde f(x)=f(x)-\mathrm i f(\mathrm i x).
+\end{equation}
+This map is complex-linear in $x$ and its real part is $f$. Conversely,
+the imaginary part of a complex-linear functional at $x$ equals minus
+its real part at $\mathrm i x$. These formulas give continuity in both
+directions and preserve pointwise convergence of sequences.
+
+For any complex Banach space, a sequence converges weakly exactly when
+it does so in the underlying real space. One direction follows by taking
+real parts in \eqref{extend}. For the other, test both components of
+each complex functional. Applying this to $E^*$ shows
+\[
+  E\ \text{is Grothendieck}
+    \quad\Longleftrightarrow\quad E_{\R}\ \text{is Grothendieck}.
+\]
+Applying the dual identification twice gives a real-linear isomorphism
+\[
+  (E^{**})_{\R}\longrightarrow (E_{\R})^{**},\qquad
+  z\longmapsto \bigl[f\longmapsto\operatorname{Re} z(\widetilde f)\bigr].
+\]
+
+\topic{A concrete complexification.}
+In the space $\mathcal L_{\R}(X^*,\C)$ of bounded real-linear maps,
+with its operator norm and pointwise complex scalar multiplication, let
+\[
+   Y=\{v:\operatorname{Re}v,\operatorname{Im}v\in J_X X\}.
+\]
+The two coordinate maps into $X^{**}$ are continuous, so $Y$ is closed.
+The formula for multiplication by a complex scalar shows that $Y$ is a
+complex subspace. The real-linear map
+\[
+  X\oplus X\longrightarrow Y_{\R},\qquad
+  (x,y)\longmapsto \bigl[f\longmapsto f(x)+\mathrm i f(y)\bigr]
+\]
+is an isomorphism. Its inverse takes the two components and applies the
+inverse of $J_X$ on its range.
+
+A finite direct sum of Grothendieck spaces is Grothendieck. Indeed,
+restrict a weak$^*$ null sequence to the summands, apply the property
+there and add the finitely many weakly null sequences pulled back by
+the coordinate projections. Thus $Y_{\R}$ and $Y$ are Grothendieck.
+
+If $Y^{**}$ were Grothendieck, then $(Y_{\R})^{**}$ would be
+Grothendieck as well. The real inclusion $X\to Y_{\R}$ has a bounded
+real-linear left inverse. Taking biduals preserves that identity, so
+$X^{**}$ is isomorphic to a complemented subspace of $(Y_{\R})^{**}$.
+The Grothendieck property passes to such subspaces by composing a
+weak$^*$ null sequence with the projection and restricting back.
+This contradicts Section~\ref{signal} and proves Theorem~\ref{main}.
+
+\appendix
+\section{Grothendieck's theorem for bounded sequences}\label{rowproof}
+
+For completeness we give the proof for $B=\linf(\N,\R)$ used in the
+formalization. The classical result is due to Grothendieck \cite{G}.
+All products and inequalities between elements of $B$ are pointwise.
+
+\topic{Positive majorants.}
+For each $f\in B^*$ there is a positive $\mu\in B^*$ of norm at most
+$\norm{f}$ with $\abs{f(x)}\le\mu(y)$ whenever $\abs{x}\le y$.
+Choose $a_j$ in the unit ball with $f(a_j)\to\norm{f}$ and put
+$\mu(y)=\lim_{j\to U}f(a_j y)$. This is a linear functional of the
+required norm bound because $\norm{a_j y}_\infty\le\norm{y}_\infty$. If $\abs{x}\le y$, then
+\[
+  \norm{\pm x + a_j(\norm{y}_\infty\one-y)}_\infty\le\norm{y}_\infty .
+\]
+Applying $f$ gives
+\[
+  \pm f(x)\le f(a_j y)+\norm{y}_\infty\bigl(\norm{f}-f(a_j)\bigr).
+\]
+Pass to the ultralimit to obtain both inequalities.
+Taking $x=0$ gives positivity. Write $\mu(S)=\mu(\one_S)$ for
+$S\subset\N$. This is a finite, finitely additive set function.
+
+\begin{lemma}\label{disjoint}
+Let $f_n\in B^*$ be weak$^*$ null, and let $w_i$ be supported on
+pairwise disjoint sets $E_i\subset\N$ with $\norm{w_i}_\infty\le M$.
+If $n_i\ge i$, then $f_{n_i}(w_i)\to0$.
+\end{lemma}
+\begin{proof}
+Passing to a subsequence and relabelling, suppose
+$\abs{f_{n_i}(w_i)}>\delta>0$ for all $i$, with $M>0$.
+For $A\subset\N$ let $w_A$ equal $w_i$ on each $E_i$, $i\in A$,
+and zero elsewhere. Its norm is at most $M$.
+
+Keep a finite set $A$ of selected indices and an infinite set $T$ of
+available indices disjoint from $A$. Start with $A=\varnothing$ and
+$T=\N$. Pick $i\in T$ arbitrarily large with
+$\abs{f_{n_i}(w_A)}<\delta/4$. For a positive majorant $\mu$ of
+$f_{n_i}$, choose an infinite $T'\subset T\setminus\{i\}$ satisfying
+\[
+  \mu\Bigl(\bigcup_{j\in T'}E_j\Bigr)<\frac{\delta}{8M}.
+\]
+Indeed, partition the available indices into sufficiently many infinite
+sets. The associated unions of supports are disjoint, and their masses
+sum to at most $\mu(\N)$.
+
+Replace $A$ by $A\cup\{i\}$ and $T$ by $T'$. At this step the absolute
+value on $w_A$ exceeds $3\delta/4$. Any future completion changes the
+vector by at most $2M$ on the displayed union and by zero outside it.
+Thus every completion retains an absolute value greater than $\delta/2$
+under $f_{n_i}$. The union of the increasing selected sets gives one
+fixed vector contradicting weak$^*$ nullity.
+\end{proof}
+
+\begin{proposition}\label{rowresult}
+The space $B$ is Grothendieck.
+\end{proposition}
+\begin{proof}
+Suppose $f_n$ is weak$^*$ null and $z\in B^{**}$ detects failure of weak
+convergence. For some $\delta>0$ and some free ultrafilter $V$ we have
+$\abs{z(f_n)}\ge8\delta$ on a set belonging to $V$. By uniform
+boundedness choose $C>0$ with $\norm{f_n}\le C$. Choose majorants
+$\mu_n$ as above, and let $\nu(v)=\lim_{n\to V}\mu_n(v)$.
+Then $\nu$ is positive. Put $M=2\norm{z}+1$ and $\rho=\delta/C$.
+
+\smallskip\noindent
+\emph{Approximation with small quadratic error.}
+For each $N$ consider the convex set
+\[
+  H_N=\{v\in B:\norm{v}_\infty\le\norm{z},\
+            \abs{f_i(v)-z(f_i)}<\delta\ (i<N)\}.
+\]
+It is nonempty. Otherwise the vector $(z(f_i))_{i<N}$ could be strictly
+separated from the closure of the image of $\norm{z}$ times the unit
+ball under $v\mapsto(f_i(v))_{i<N}$. For separating coefficients $c_i$ and $h=\sum_{i<N}c_if_i$ this would give
+\[
+  z(h)=\sum_{i<N}c_i z(f_i)>
+  \sup_{\norm{v}_\infty\le\norm{z}}h(v)=\norm{z}\,\norm{h},
+\]
+contrary to the bidual norm bound.
+
+Let $q(v)=\nu(v^2)$ and $r=\sup_N\inf_{v\in H_N}q(v)$.
+This number lies between $0$ and $\norm{\nu}\,\norm{z}^2$.
+For any $e>0$ choose $N$ with $\inf_{H_N}q>r-e/16$ and $x\in H_N$
+with $q(x)<r+e/16$. For each $n$ choose $y\in H_{N+n+1}$ with
+$q(y)<r+e/16$. The midpoint lies in $H_N$, whence
+\[
+  q(y-x)=2q(x)+2q(y)-4q((x+y)/2)<e .
+\]
+In particular $x$ is fixed before $n$ is chosen.
+
+\smallskip\noindent
+\emph{Disjoint supports.}
+Suppose the union $S$ of the supports used so far satisfies
+$\nu(S)<\delta/M$. Start with the empty set. Perform the preceding
+approximation with $e=(\delta/M-\nu(S))\rho^2$. Choose $n$ arbitrarily
+large such that
+\[
+  \abs{z(f_n)}\ge8\delta,\qquad
+  \abs{f_n(x)}<\delta,\qquad \mu_n(S)<\delta/M .
+\]
+The three conditions hold together on a member of $V$ by the choice
+of $V$, weak$^*$ nullity and the definition of $\nu$, respectively.
+Take the corresponding $y$ and put $v=y-x$ and
+$T=\{j\notin S:\abs{v(j)}>\rho\}$.
+We have $\norm{v}_\infty\le M$. From $\rho^2\one_T\le v^2$ and positivity we obtain
+\[
+  \rho^2\nu(T)\le q(v)<(\delta/M-\nu(S))\rho^2,
+  \qquad \nu(S\cup T)<\delta/M.
+\]
+
+Now $\abs{f_n(v)} > 6\delta$. Discarding $S$ costs at most
+$M\mu_n(S)<\delta$. Discarding the rest outside $T$ costs at most
+$C\rho=\delta$. Thus $w=\one_T v$ has norm at most $M$ and
+$\abs{f_n(w)}>\delta$. Iterating with $S\cup T$ and increasing $n$
+contradicts Lemma~\ref{disjoint}.
+\end{proof}
+
+\section*{Formal verification and provenance}
+
+The main Lean theorems use only standard mathematical objects in their
+statements. The two negative answers refer to continuous duals.
+\begin{center}
+\small
+\renewcommand{\arraystretch}{1.2}
+\begin{tabular}{@{}ll@{}}
+\texttt{diestel\_problem\_four} & Real scalars\\
+\texttt{diestel\_problem\_four\_complex} & Complex scalars\\
+\texttt{diestel\_counterexample} & Real $\lone$ with norm-one projection
+\end{tabular}
+\end{center}
+
+\noindent The standalone interface imports only Mathlib. It proves the logical
+equivalence between the expanded negative answer and the existence
+of a counterexample. A separate module applies that equivalence directly
+to the proof. Appendix~\ref{rowproof} is formalized as part of the proof,
+including its finite-dimensional separation argument.
+
+The proof uses choice, in particular to choose ultrafilters. It needs no
+additional set-theoretic hypothesis. The formalization uses Lean~4.35.0
+and the corresponding Mathlib release. The source package records the
+exact versions, the proof checks, and instructions for independent replay.
+
+\topic{Related work and disclosure.}
+The survey \cite{GK} gives the historical setting and points to
+Johnson's example. Hamad's recent preprint \cite{H} concerns Diestel's
+Problem~6, on reflexivity when the space and its dual are both
+Grothendieck. Its use of small supports informed the search for an
+elementary proof of the auxiliary result in Appendix~\ref{rowproof}.
+No result of that preprint is assumed. The construction, formalization,
+and manuscript were developed with an AI research agent. This version
+has not undergone independent human peer review.
+
+\begin{thebibliography}{99}
+\small
+\bibitem{D}
+J. Diestel,
+\doi{10.1016/B978-0-12-702450-9.50015-4}{Grothendieck spaces and vector measures},
+in \emph{Vector and Operator Valued Measures and Applications},
+Academic Press, 1973, 97--108.
+
+\bibitem{GK}
+M. González and T. Kania,
+\doi{10.1007/s11537-021-2116-3}{Grothendieck spaces: the landscape and perspectives},
+\emph{Japan. J. Math.} \textbf{16} (2021), 247--313.
+\href{https://arxiv.org/abs/2102.03838v3}{arXiv:2102.03838v3}.
+
+\bibitem{G}
+A. Grothendieck,
+\doi{10.4153/CJM-1953-017-4}{Sur les applications linéaires faiblement compactes
+d'espaces du type $C(K)$}, \emph{Canad. J. Math.} \textbf{5} (1953), 129--173.
+
+\bibitem{H}
+S. Hamad,
+\href{https://hexagonmath.org/2612.01453v1}{A nonreflexive Grothendieck space
+with Grothendieck dual}, Hexagon preprint 2612.01453v1, 12 December 2026.
+
+\bibitem{J}
+W. B. Johnson,
+\doi{10.1007/BF02762804}{A complementary universal conjugate Banach space
+and its relation to the approximation problem},
+\emph{Israel J. Math.} \textbf{13} (1972), 301--310.
+
+\bibitem{MO}
+A. Lissitsin,
+\href{https://mathoverflow.net/questions/149326}{Second duals of Grothendieck spaces},
+MathOverflow question 149326, with historical attribution by T. Kania.
+
+\bibitem{R1}
+UlteriorAI, Open Math Agents,
+\href{https://github.com/lefttosolve2/open-math-agents/blob/ef053c4f0a8614bc471c3d8267e6d159131ddd4d/reductions/mo-149326.R1.lean}{Reduction R1
+for MathOverflow question 149326}, conditions H1 and H2, revision
+\texttt{ef053c4f}, accessed 17 December 2026.
+\end{thebibliography}
+\end{document}

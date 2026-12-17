@@ -1,0 +1,5 @@
+Verified the pinned Git blob c3ccaab1fbcab93255634cabcc1ab0ba44237c49 for ef053c4f0a8614bc471c3d8267e6d159131ddd4d / statements/mo-149326.lean
+Verified the pinned Git blob e5e31198b04b75e8cf27f671ab07ca2e143420fd for ef053c4f0a8614bc471c3d8267e6d159131ddd4d / reductions/mo-149326.R1.lean
+Verified the pinned Git blob c3ccaab1fbcab93255634cabcc1ab0ba44237c49 for fb89ddea735918c342d4cb3ce4ce3f482e61bf1d / statements/mo-149326.lean
+Verified the pinned Git blob e5e31198b04b75e8cf27f671ab07ca2e143420fd for fb89ddea735918c342d4cb3ce4ce3f482e61bf1d / reductions/mo-149326.R1.lean
+All three negated upstream statements checked by direct term assignment.
